@@ -1,2 +1,2 @@
 # uma linha por vídeo: estilo (fofo ou caderno) e o roteiro (nome do arquivo ou auto = próximo da fila)
-fofo 104_tres-especialistas-nenhuma-conversa.md
+caderno 105_ele-quer-dizer-e-nao-sai.md
