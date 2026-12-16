@@ -1,2 +1,4 @@
 - 16/12 15:39 · Fábrica · começou 2026-12-16_fofo_tres-especialistas-nenhuma-conversa
 - 16/12 15:43 · Fábrica · pronto 2026-12-16_fofo_tres-especialistas-nenhuma-conversa (Fofo, 50.89s) — aguardando revisão (revisao.jpg)
+- 16/12 15:48 · Fábrica · começou 2026-12-16_ele-quer-dizer-e-nao-sai
+- 16/12 15:48 · Fábrica · ERRO: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/remotion-cli.js render Video /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/final.mp4 --props=/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/props.json --codec=h264 --gl=angle --concurrency=3

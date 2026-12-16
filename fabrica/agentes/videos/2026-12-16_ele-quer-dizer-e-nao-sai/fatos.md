@@ -1,0 +1,1 @@
+Comunicação alternativa e aumentativa (CAA) tem boa base de evidência no autismo; revisões indicam que não impede o desenvolvimento da fala (Schlosser & Wendt 2008). Recurso premium, não citar preço. Não prometer fala. Nenhum número é narrado. Fonte principal: `base-cientifica/base-cientifica.md`.
