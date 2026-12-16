@@ -35,6 +35,8 @@ jobs:
           git push -q || true
       - name: Salvar vídeos no repositório
         run: |
+          set -x
+          exec > fabrica/salvar-log.txt 2>&1
           git config user.name pluralyapp
           git config user.email pluralyapp@users.noreply.github.com
           git add -A -f videos fabrica
@@ -42,6 +44,13 @@ jobs:
           git diff --cached --quiet || git commit -q -m "Fábrica: novos vídeos"
           git pull --rebase -q
           git push
+      - name: Publicar log do salvamento
+        if: always()
+        run: |
+          git add -f fabrica/salvar-log.txt || true
+          git commit -q -m "Log do salvamento" -- fabrica/salvar-log.txt || true
+          git pull --rebase -q || true
+          git push -q || true
       - name: Falhar se a fábrica falhou
         if: steps.fab.outcome == 'failure'
         run: exit 1
