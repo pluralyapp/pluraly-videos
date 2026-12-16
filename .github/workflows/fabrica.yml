@@ -21,6 +21,8 @@ jobs:
           (cd fabrica/agentes/motor && npm ci)
           (cd fabrica/agentes/personagens/fofo2d && npm ci)
       - name: Fabricar
+        id: fab
+        continue-on-error: true
         run: bash fabrica/fabricar-pedido.sh
       - name: Salvar vídeos no repositório
         run: |
@@ -28,8 +30,11 @@ jobs:
           git config user.email pluralyapp@users.noreply.github.com
           # roteiros usados saem da fila
           for f in videos/*.mp4; do b=$(basename "$f" .mp4); [ -f "fabrica/agentes/roteiros-prontos/$b.md" ] && mkdir -p fabrica/agentes/roteiros-prontos/usados && git mv "fabrica/agentes/roteiros-prontos/$b.md" "fabrica/agentes/roteiros-prontos/usados/$b.md"; done || true
-          git add videos fabrica
+          git add -f videos fabrica
           git diff --cached --quiet || (git commit -m "Fábrica: novos vídeos" && git pull --rebase -q && git push)
+      - name: Falhar se a fábrica falhou
+        if: steps.fab.outcome == 'failure'
+        run: exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: videos, path: videos/*.jpg, if-no-files-found: ignore }

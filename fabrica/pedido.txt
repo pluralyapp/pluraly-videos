@@ -1,2 +1,3 @@
 # uma linha por vídeo: estilo (fofo ou caderno) e o roteiro (nome do arquivo ou auto = próximo da fila)
 caderno 105_ele-quer-dizer-e-nao-sai.md
+# tentativa 2
