@@ -1,0 +1,2 @@
+- 16/12 15:39 · Fábrica · começou 2026-12-16_fofo_tres-especialistas-nenhuma-conversa
+- 16/12 15:43 · Fábrica · pronto 2026-12-16_fofo_tres-especialistas-nenhuma-conversa (Fofo, 50.89s) — aguardando revisão (revisao.jpg)
