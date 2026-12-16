@@ -1,0 +1,68 @@
+começou 2026-12-16_ele-quer-dizer-e-nao-sai
+[90mDownloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell[39m
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Getting Headless Shell - 9.5 Mb/102.5 Mb
+Getting Headless Shell - 19.1 Mb/102.5 Mb
+Getting Headless Shell - 28.6 Mb/102.5 Mb
+Getting Headless Shell - 38.2 Mb/102.5 Mb
+Getting Headless Shell - 47.7 Mb/102.5 Mb
+Getting Headless Shell - 57.3 Mb/102.5 Mb
+Getting Headless Shell - 66.8 Mb/102.5 Mb
+Getting Headless Shell - 76.4 Mb/102.5 Mb
+Getting Headless Shell - 85.9 Mb/102.5 Mb
+Getting Headless Shell - 95.5 Mb/102.5 Mb
+Got Headless Shell
+Bundling 6%
+Bundling 21%
+Bundling 32%
+Bundling 43%
+Bundling 54%
+Bundling 65%
+Bundling 70%
+Bundling 75%
+Bundling 80%
+Bundling 85%
+Bundling 91%
+Bundling 99%
+Bundling 100%
+
+[31mError: Module not found: Error: Can't resolve './testes/Testes' in '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src'[39m
+[31mresolve './testes/Testes' in '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src'[39m
+[31m  using description file: /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/package.json (relative path: ./src)[39m
+[31m    Field 'browser' doesn't contain a valid alias configuration[39m
+[31m    using description file: /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/package.json (relative path: ./src/testes/Testes)[39m
+[31m      no extension[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes doesn't exist[39m
+[31m      .ts[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.ts doesn't exist[39m
+[31m      .tsx[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.tsx doesn't exist[39m
+[31m      .web.js[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.web.js doesn't exist[39m
+[31m      .js[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.js doesn't exist[39m
+[31m      .jsx[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.jsx doesn't exist[39m
+[31m      .mjs[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.mjs doesn't exist[39m
+[31m      .cjs[39m
+[31m        Field 'browser' doesn't contain a valid alias configuration[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes.cjs doesn't exist[39m
+[31m      as directory[39m
+[31m        /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/src/testes/Testes doesn't exist[39m
+[31m    at runWebpack (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/bundler/dist/bundle.js:239:23)[39m
+[31m    at async Object.internalBundle (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/bundler/dist/bundle.js:243:13)[39m
+[31m    at async bundleOnCli (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/dist/setup-cache.js:153:21)[39m
+[31m    at async bundleOnCliOrTakeServeUrl (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/dist/setup-cache.js:35:21)[39m
+[31m    at async renderVideoFlow (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/dist/render-flows/render.js:182:53)[39m
+[31m    at async render (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/dist/render.js:177:5)[39m
+[31m    at async cli (/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/dist/index.js:119:13)[39m
+ERRO: Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/remotion-cli.js render Video /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/final.mp4 --props=/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/props.json --codec=h264 --gl=angle --concurrency=3
+prontos: 0
