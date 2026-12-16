@@ -1,0 +1,865 @@
+{
+  "etiqueta": "AUTISMO E A COMIDA",
+  "dupla": "b",
+  "cenas": [
+    {
+      "numero": 1,
+      "inicio": 0,
+      "fim": 6.395,
+      "cenario": "cozinha",
+      "hora": 9,
+      "minuto": 0,
+      "legendaY": 1305,
+      "noite": false,
+      "camera": [
+        {
+          "em": 0,
+          "zoom": 1,
+          "fx": 540,
+          "fy": 960
+        },
+        {
+          "em": 6.395,
+          "zoom": 1.05,
+          "fx": 520,
+          "fy": 940
+        }
+      ],
+      "personagens": [
+        {
+          "tipo": "mae",
+          "x": 350,
+          "y": 1490,
+          "escala": 1.22,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "aflita",
+              "pose": "parada"
+            }
+          ],
+          "entrada": 0
+        },
+        {
+          "tipo": "crianca",
+          "x": 740,
+          "y": 1490,
+          "escala": 1.22,
+          "flip": false,
+          "cordao": false,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "aflita",
+              "pose": "parada"
+            }
+          ],
+          "entrada": 0.12
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "inicio": 6.395,
+      "fim": 10.693,
+      "cenario": "cozinha",
+      "hora": 9,
+      "minuto": 2,
+      "legendaY": 1305,
+      "noite": false,
+      "camera": [
+        {
+          "em": 0,
+          "zoom": 1.02,
+          "fx": 350,
+          "fy": 650,
+          "dy": 10
+        },
+        {
+          "em": 4.298,
+          "zoom": 1.16,
+          "fx": 350,
+          "fy": 650,
+          "dy": 45
+        }
+      ],
+      "personagens": [
+        {
+          "tipo": "mae",
+          "x": 350,
+          "y": 1490,
+          "escala": 1.22,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "cansada",
+              "pose": "cansada"
+            }
+          ]
+        },
+        {
+          "tipo": "crianca",
+          "x": 740,
+          "y": 1490,
+          "escala": 1.22,
+          "flip": false,
+          "cordao": false,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "aflita",
+              "pose": "parada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "inicio": 10.693,
+      "fim": 26.096,
+      "cenario": "cozinha",
+      "hora": 9,
+      "minuto": 5,
+      "legendaY": 1305,
+      "noite": false,
+      "camera": [
+        {
+          "em": 0,
+          "zoom": 1.08,
+          "fx": 540,
+          "fy": 900
+        },
+        {
+          "em": 15.403,
+          "zoom": 1,
+          "fx": 540,
+          "fy": 960
+        }
+      ],
+      "personagens": [
+        {
+          "tipo": "mae",
+          "x": 350,
+          "y": 1490,
+          "escala": 1.22,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "calma",
+              "pose": "parada"
+            }
+          ]
+        },
+        {
+          "tipo": "crianca",
+          "x": 740,
+          "y": 1490,
+          "escala": 1.22,
+          "flip": false,
+          "cordao": false,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "calma",
+              "pose": "parada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "inicio": 26.096,
+      "fim": 32.599,
+      "cenario": "cozinha",
+      "hora": 9,
+      "minuto": 6,
+      "legendaY": 1305,
+      "noite": false,
+      "camera": [
+        {
+          "em": 0,
+          "zoom": 1,
+          "fx": 540,
+          "fy": 960
+        },
+        {
+          "em": 6.502999999999997,
+          "zoom": 1.05,
+          "fx": 520,
+          "fy": 940
+        }
+      ],
+      "personagens": [
+        {
+          "tipo": "mae",
+          "x": 165,
+          "y": 1500,
+          "escala": 1.1,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "calma",
+              "pose": "celular"
+            }
+          ]
+        },
+        {
+          "tipo": "crianca",
+          "x": 445,
+          "y": 1500,
+          "escala": 1.1,
+          "flip": true,
+          "cordao": false,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "calma",
+              "pose": "aponta"
+            }
+          ]
+        }
+      ],
+      "celular": {
+        "tela": "escada",
+        "texto": {
+          "print": "telas/escada-menina.png",
+          "durS": 6.502999999999997
+        },
+        "em": 0.15,
+        "x": 700,
+        "y": 780,
+        "largura": 330,
+        "rotacao": 3,
+        "etapaAtual": 3,
+        "hora": 9,
+        "minuto": 6
+      }
+    },
+    {
+      "numero": 5,
+      "inicio": 32.599,
+      "fim": 37.122,
+      "cenario": "cozinha",
+      "hora": 9,
+      "minuto": 20,
+      "legendaY": 1305,
+      "noite": false,
+      "camera": [
+        {
+          "em": 0,
+          "zoom": 1,
+          "fx": 540,
+          "fy": 960
+        },
+        {
+          "em": 4.523000000000003,
+          "zoom": 1.05,
+          "fx": 520,
+          "fy": 940
+        }
+      ],
+      "personagens": [
+        {
+          "tipo": "mae",
+          "x": 350,
+          "y": 1490,
+          "escala": 1.22,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "aliviada",
+              "pose": "parada"
+            },
+            {
+              "em": 2.04,
+              "mood": "feliz",
+              "pose": "parada"
+            }
+          ]
+        },
+        {
+          "tipo": "crianca",
+          "x": 740,
+          "y": 1490,
+          "escala": 1.22,
+          "flip": false,
+          "cordao": false,
+          "estados": [
+            {
+              "em": 0,
+              "mood": "feliz",
+              "pose": "pulo"
+            },
+            {
+              "em": 2.04,
+              "mood": "feliz",
+              "pose": "parada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "inicio": 37.122,
+      "fim": 43.41,
+      "cenario": "cartao",
+      "hora": 9,
+      "minuto": 20,
+      "personagens": [],
+      "legendaY": 1305,
+      "noite": false,
+      "telaCartao": "escada",
+      "textoCartao": {
+        "print": "telas/escada-menina.png"
+      },
+      "celularLayout": "centro"
+    }
+  ],
+  "palavras": [
+    {
+      "texto": "Como",
+      "inicio": 0.054,
+      "fim": 0.296
+    },
+    {
+      "texto": "oferecer",
+      "inicio": 0.309,
+      "fim": 0.914
+    },
+    {
+      "texto": "um",
+      "inicio": 0.927,
+      "fim": 1.008
+    },
+    {
+      "texto": "alimento",
+      "inicio": 1.022,
+      "fim": 1.519
+    },
+    {
+      "texto": "novo",
+      "inicio": 1.532,
+      "fim": 1.909
+    },
+    {
+      "texto": "sem",
+      "inicio": 1.922,
+      "fim": 2.177
+    },
+    {
+      "texto": "virar",
+      "inicio": 2.191,
+      "fim": 2.513
+    },
+    {
+      "texto": "guerra?",
+      "inicio": 2.54,
+      "fim": 3.038
+    },
+    {
+      "texto": "Eu",
+      "inicio": 3.32,
+      "fim": 3.441
+    },
+    {
+      "texto": "tentei",
+      "inicio": 3.454,
+      "fim": 3.831
+    },
+    {
+      "texto": "insistir,",
+      "inicio": 3.844,
+      "fim": 4.435
+    },
+    {
+      "texto": "esconder,",
+      "inicio": 4.758,
+      "fim": 5.336
+    },
+    {
+      "texto": "negociar.",
+      "inicio": 5.39,
+      "fim": 6.075
+    },
+    {
+      "texto": "Todo",
+      "inicio": 6.449,
+      "fim": 6.691
+    },
+    {
+      "texto": "almoço",
+      "inicio": 6.704,
+      "fim": 7.201
+    },
+    {
+      "texto": "era",
+      "inicio": 7.215,
+      "fim": 7.336
+    },
+    {
+      "texto": "uma",
+      "inicio": 7.349,
+      "fim": 7.484
+    },
+    {
+      "texto": "batalha,",
+      "inicio": 7.497,
+      "fim": 8.089
+    },
+    {
+      "texto": "e",
+      "inicio": 8.344,
+      "fim": 8.425
+    },
+    {
+      "texto": "eu",
+      "inicio": 8.438,
+      "fim": 8.532
+    },
+    {
+      "texto": "me",
+      "inicio": 8.546,
+      "fim": 8.64
+    },
+    {
+      "texto": "sentia",
+      "inicio": 8.653,
+      "fim": 9.123
+    },
+    {
+      "texto": "a",
+      "inicio": 9.137,
+      "fim": 9.177
+    },
+    {
+      "texto": "pior",
+      "inicio": 9.191,
+      "fim": 9.54
+    },
+    {
+      "texto": "mãe",
+      "inicio": 9.554,
+      "fim": 9.782
+    },
+    {
+      "texto": "da",
+      "inicio": 9.796,
+      "fim": 9.916
+    },
+    {
+      "texto": "mesa.",
+      "inicio": 9.93,
+      "fim": 10.373
+    },
+    {
+      "texto": "O",
+      "inicio": 10.747,
+      "fim": 10.868
+    },
+    {
+      "texto": "que",
+      "inicio": 10.881,
+      "fim": 11.016
+    },
+    {
+      "texto": "mudou:",
+      "inicio": 11.029,
+      "fim": 11.446
+    },
+    {
+      "texto": "na",
+      "inicio": 11.634,
+      "fim": 11.768
+    },
+    {
+      "texto": "criança",
+      "inicio": 11.782,
+      "fim": 12.198
+    },
+    {
+      "texto": "autista,",
+      "inicio": 12.212,
+      "fim": 12.803
+    },
+    {
+      "texto": "comida",
+      "inicio": 12.844,
+      "fim": 13.274
+    },
+    {
+      "texto": "nova",
+      "inicio": 13.287,
+      "fim": 13.677
+    },
+    {
+      "texto": "pode",
+      "inicio": 13.69,
+      "fim": 13.973
+    },
+    {
+      "texto": "ser",
+      "inicio": 13.986,
+      "fim": 14.188
+    },
+    {
+      "texto": "sensorial,",
+      "inicio": 14.201,
+      "fim": 14.94
+    },
+    {
+      "texto": "cheiro,",
+      "inicio": 15.008,
+      "fim": 15.478
+    },
+    {
+      "texto": "textura,",
+      "inicio": 15.559,
+      "fim": 16.123
+    },
+    {
+      "texto": "cor.",
+      "inicio": 16.19,
+      "fim": 16.499
+    },
+    {
+      "texto": "E",
+      "inicio": 16.782,
+      "fim": 16.876
+    },
+    {
+      "texto": "pressão",
+      "inicio": 16.889,
+      "fim": 17.346
+    },
+    {
+      "texto": "faz",
+      "inicio": 17.36,
+      "fim": 17.534
+    },
+    {
+      "texto": "ela",
+      "inicio": 17.548,
+      "fim": 17.857
+    },
+    {
+      "texto": "recusar",
+      "inicio": 17.87,
+      "fim": 18.354
+    },
+    {
+      "texto": "mais.",
+      "inicio": 18.368,
+      "fim": 18.892
+    },
+    {
+      "texto": "Então",
+      "inicio": 19.173,
+      "fim": 19.59
+    },
+    {
+      "texto": "o",
+      "inicio": 19.603,
+      "fim": 19.644
+    },
+    {
+      "texto": "caminho",
+      "inicio": 19.657,
+      "fim": 20.141
+    },
+    {
+      "texto": "é",
+      "inicio": 20.154,
+      "fim": 20.208
+    },
+    {
+      "texto": "pequeno:",
+      "inicio": 20.222,
+      "fim": 20.786
+    },
+    {
+      "texto": "ver,",
+      "inicio": 21.082,
+      "fim": 21.378
+    },
+    {
+      "texto": "cheirar,",
+      "inicio": 21.445,
+      "fim": 21.982
+    },
+    {
+      "texto": "tocar,",
+      "inicio": 22.211,
+      "fim": 22.668
+    },
+    {
+      "texto": "e",
+      "inicio": 22.95,
+      "fim": 22.99
+    },
+    {
+      "texto": "só",
+      "inicio": 23.004,
+      "fim": 23.206
+    },
+    {
+      "texto": "depois",
+      "inicio": 23.219,
+      "fim": 23.636
+    },
+    {
+      "texto": "provar.",
+      "inicio": 23.649,
+      "fim": 24.133
+    },
+    {
+      "texto": "Cada",
+      "inicio": 24.416,
+      "fim": 24.712
+    },
+    {
+      "texto": "passo",
+      "inicio": 24.725,
+      "fim": 25.115
+    },
+    {
+      "texto": "conta.",
+      "inicio": 25.128,
+      "fim": 25.626
+    },
+    {
+      "texto": "Aqui",
+      "inicio": 26.15,
+      "fim": 26.445
+    },
+    {
+      "texto": "eu",
+      "inicio": 26.459,
+      "fim": 26.58
+    },
+    {
+      "texto": "marco",
+      "inicio": 26.593,
+      "fim": 26.996
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.01,
+      "fim": 27.306
+    },
+    {
+      "texto": "tentativa,",
+      "inicio": 27.319,
+      "fim": 28.126
+    },
+    {
+      "texto": "até",
+      "inicio": 28.394,
+      "fim": 28.636
+    },
+    {
+      "texto": "as",
+      "inicio": 28.65,
+      "fim": 28.811
+    },
+    {
+      "texto": "que",
+      "inicio": 28.825,
+      "fim": 28.945
+    },
+    {
+      "texto": "ela",
+      "inicio": 28.959,
+      "fim": 29.161
+    },
+    {
+      "texto": "só",
+      "inicio": 29.174,
+      "fim": 29.416
+    },
+    {
+      "texto": "olhou.",
+      "inicio": 29.429,
+      "fim": 29.833
+    },
+    {
+      "texto": "E",
+      "inicio": 30.115,
+      "fim": 30.209
+    },
+    {
+      "texto": "dá",
+      "inicio": 30.222,
+      "fim": 30.384
+    },
+    {
+      "texto": "para",
+      "inicio": 30.397,
+      "fim": 30.652
+    },
+    {
+      "texto": "ver",
+      "inicio": 30.666,
+      "fim": 30.867
+    },
+    {
+      "texto": "o",
+      "inicio": 30.881,
+      "fim": 30.948
+    },
+    {
+      "texto": "quanto",
+      "inicio": 30.962,
+      "fim": 31.324
+    },
+    {
+      "texto": "ela",
+      "inicio": 31.338,
+      "fim": 31.499
+    },
+    {
+      "texto": "já",
+      "inicio": 31.513,
+      "fim": 31.674
+    },
+    {
+      "texto": "avançou.",
+      "inicio": 31.687,
+      "fim": 32.279
+    },
+    {
+      "texto": "Hoje",
+      "inicio": 32.653,
+      "fim": 32.989
+    },
+    {
+      "texto": "a",
+      "inicio": 33.002,
+      "fim": 33.043
+    },
+    {
+      "texto": "cenoura",
+      "inicio": 33.056,
+      "fim": 33.54
+    },
+    {
+      "texto": "já",
+      "inicio": 33.553,
+      "fim": 33.715
+    },
+    {
+      "texto": "chega",
+      "inicio": 33.728,
+      "fim": 34.077
+    },
+    {
+      "texto": "perto",
+      "inicio": 34.091,
+      "fim": 34.44
+    },
+    {
+      "texto": "do",
+      "inicio": 34.454,
+      "fim": 34.561
+    },
+    {
+      "texto": "garfo,",
+      "inicio": 34.575,
+      "fim": 35.099
+    },
+    {
+      "texto": "e",
+      "inicio": 35.314,
+      "fim": 35.395
+    },
+    {
+      "texto": "ninguém",
+      "inicio": 35.408,
+      "fim": 35.784
+    },
+    {
+      "texto": "brigou",
+      "inicio": 35.798,
+      "fim": 36.174
+    },
+    {
+      "texto": "por",
+      "inicio": 36.188,
+      "fim": 36.349
+    },
+    {
+      "texto": "isso.",
+      "inicio": 36.362,
+      "fim": 36.752
+    },
+    {
+      "texto": "Sem",
+      "inicio": 37.176,
+      "fim": 37.485
+    },
+    {
+      "texto": "pressa",
+      "inicio": 37.498,
+      "fim": 37.902
+    },
+    {
+      "texto": "também",
+      "inicio": 37.915,
+      "fim": 38.332
+    },
+    {
+      "texto": "é",
+      "inicio": 38.345,
+      "fim": 38.399
+    },
+    {
+      "texto": "progresso.",
+      "inicio": 38.412,
+      "fim": 39.138
+    },
+    {
+      "texto": "Essas",
+      "inicio": 39.42,
+      "fim": 39.756
+    },
+    {
+      "texto": "e",
+      "inicio": 39.77,
+      "fim": 39.904
+    },
+    {
+      "texto": "mais",
+      "inicio": 39.918,
+      "fim": 40.16
+    },
+    {
+      "texto": "funções,",
+      "inicio": 40.173,
+      "fim": 40.859
+    },
+    {
+      "texto": "só",
+      "inicio": 40.993,
+      "fim": 41.195
+    },
+    {
+      "texto": "no",
+      "inicio": 41.208,
+      "fim": 41.329
+    },
+    {
+      "texto": "Pluraly.",
+      "inicio": 41.342,
+      "fim": 41.893
+    }
+  ],
+  "audio": "audio/narracao.wav",
+  "duracao": 43.41,
+  "marca": {
+    "nome": "Pluraly",
+    "cta": "Entre na lista de espera, link na bio."
+  },
+  "funcao": "escada"
+}

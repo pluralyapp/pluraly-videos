@@ -1,0 +1,1 @@
+Quando o logo existir, coloque aqui como logo.png e avise no MARCA.md. Em telas/, os prints reais das telas do app.

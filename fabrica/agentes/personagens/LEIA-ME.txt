@@ -1,0 +1,4 @@
+chars.js: a biblioteca que desenha as 4 mães, as 4 crianças e a Lumi (as instruções de uso estão no topo do arquivo).
+maes_plural.png: como cada dupla fica (em cima o dia tranquilo, embaixo o momento difícil).
+exemplo_folha.js: exemplo de uso. Rode "node exemplo_folha.js" nesta pasta para gerar sheet2.html.
+As fontes Sora e Atkinson Hyperlegible estão em ../identidade-visual/fontes/.
