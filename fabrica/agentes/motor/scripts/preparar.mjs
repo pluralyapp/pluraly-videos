@@ -200,7 +200,7 @@ if (fs.existsSync(cenasJsonPath)) {
 // Garante cartão final parado pelo menos 2.5 segundos depois da última palavra
 const ultimaPalavraFim = palavras.length ? Math.max(...palavras.map((p) => p.fim)) : 0;
 const duracaoCenas = cenas.length ? Math.max(...cenas.map((c) => c.fim)) : 3;
-const duracao = Math.max(duracaoCenas, +(ultimaPalavraFim + 2.6).toFixed(2));
+const duracao = Math.max(duracaoCenas, +(ultimaPalavraFim + 1.4).toFixed(2));
 if (cenas.length && cenas[cenas.length - 1].cenario === 'cartao') {
   cenas[cenas.length - 1].fim = duracao;
 }

@@ -348,3 +348,9 @@ Telas reais em `motor/public/telas/` (versão `-menina` para duplas b e d; os ad
 - **Comunidade:** prioridade (pedido do Yuri, 17/11): a dor da mãe sozinha. Pode voltar com mais frequência que as outras (até 1 a cada 6 vídeos), com temas diferentes (família que julga, amigas que somem, noite sem ninguém, comentário de estranho).
 - **Profissionais:** os nomes nas telas são fictícios do protótipo. Nunca dizer que são "verificados" nem prometer vaga; dizer "tem profissionais" e "dá para ver quem conhece autismo".
 - **Aprender:** dizer "com base científica, revisados pela equipe de psicologia"; nunca "aprovado por médicos".
+
+## Ajustes de produção da fábrica na nuvem (Yuri, 17/12/2026)
+- Voz: edge-tts, sintetizada por oração (legenda sincronizada pelo tempo real do áudio). Voz melhor só com serviço pago (decisão do Yuri).
+- Final: UMA frase de fechamento. Se o passo 6 já termina com "Siga o perfil…", a fábrica NÃO acrescenta "Essas e mais funções, só no Pluraly."
+- Tela final do Plural mais curta: Fofo segura 0,8 s depois da última palavra (era 1,4); Caderno 1,4 s (era 2,6).
+- Como pedir ajustes: o Yuri fala no chat o que arrumar; o Claude muda o código/regra em `fabrica/` e registra aqui.

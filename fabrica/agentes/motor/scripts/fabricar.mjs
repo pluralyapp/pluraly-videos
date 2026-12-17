@@ -342,7 +342,7 @@ const montarProps = (r, tempos) => {
   });
   cenas.push({ ...base(4), camera: camLeve(d(4)), personagens: dupla([st('aliviada', 'parada'), st('feliz', 'parada', +(d(4) * 0.45).toFixed(2))], [st('feliz', 'pulo'), st('feliz', 'parada', +(d(4) * 0.45).toFixed(2))], false) });
   const ultimaPalavra = Math.max(...palavras.map((p) => p.fim));
-  const duracao = +(Math.max(tc[5].fim, ultimaPalavra) + 1.4).toFixed(2);
+  const duracao = +(Math.max(tc[5].fim, ultimaPalavra) + 0.8).toFixed(2);
   const [hF, mF] = horaCena(4);
   cenas.push({ numero: 6, inicio: tc[5].inicio, fim: duracao, cenario: 'cartao', hora: hF, minuto: mF, personagens: [], legendaY: 1305, noite: r.noite, telaCartao: r.tela, textoCartao: textoCartao(r.textoTela), celularLayout: 'centro' });
   return { etiqueta: r.etiqueta, dupla: r.dupla, cenas, palavras, audio: 'audio/narracao.wav', duracao, marca: { nome: marca.nome, cta: marca.cta }, funcao: r.tela };
