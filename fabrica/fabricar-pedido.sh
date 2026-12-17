@@ -15,7 +15,7 @@ while read -r estilo roteiro; do
   alvo="${roteiro:-}"
   [[ -z "$alvo" || "$alvo" == "auto" ]] && alvo="$(ls "$AG/roteiros-prontos" | grep -E '^[0-9]+_.+\.md$' | sort -n | head -1)"
   echo "=== $estilo $alvo ==="
-  ( cd "$MOTOR" && node scripts/fabricar.mjs "${args[@]}" ) 2>&1 | tee -a "$RAIZ/fabrica/ultimo-log.txt" | tail -n 40; [[ ${PIPESTATUS[0]} -eq 0 ]] || { echo "FALHOU: $estilo $alvo"; continue; }
+  ( cd "$MOTOR" && node scripts/fabricar.mjs "${args[@]}" ) </dev/null 2>&1 | tee -a "$RAIZ/fabrica/ultimo-log.txt" | tail -n 40; [[ ${PIPESTATUS[0]} -eq 0 ]] || { echo "FALHOU: $estilo $alvo"; continue; }
   pasta="$(ls -dt "$AG"/videos/*/ 2>/dev/null | head -1)"
   if [[ -f "$pasta/final.mp4" ]]; then
     base="${alvo%.md}"
