@@ -10,3 +10,4 @@
 - 17/12 07:09 · Fábrica · pronto 2026-12-17_a-noite-que-nao-acaba (50.41s) — aguardando revisão (revisao.jpg)
 - 17/12 07:14 · Fábrica · começou 2026-12-17_fofo_sera-que-eu-fiz-algo-errado
 - 17/12 07:17 · Fábrica · pronto 2026-12-17_fofo_sera-que-eu-fiz-algo-errado (Fofo, 47.22s) — aguardando revisão (revisao.jpg)
+- 17/12 11:23 · Fábrica · ERRO: ENOENT: no such file or directory, open '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/roteiros-prontos/104_tres-especialistas-nenhuma-conversa.md'
