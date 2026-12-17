@@ -1,14 +1,2 @@
-começou 2026-12-17_fofo_sera-que-eu-fiz-algo-errado
-quadro 0/1133 (0s)
-quadro 120/1133 (14s)
-quadro 240/1133 (28s)
-quadro 360/1133 (42s)
-quadro 480/1133 (56s)
-quadro 600/1133 (70s)
-quadro 720/1133 (85s)
-quadro 840/1133 (99s)
-quadro 960/1133 (111s)
-quadro 1080/1133 (122s)
-Fofo pronto: /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-17_fofo_sera-que-eu-fiz-algo-errado/final.mp4
-pronto 2026-12-17_fofo_sera-que-eu-fiz-algo-errado (Fofo, 47.22s) — aguardando revisão (revisao.jpg)
-prontos: 1
+ERRO: ENOENT: no such file or directory, open '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/roteiros-prontos/104_tres-especialistas-nenhuma-conversa.md'
+prontos: 0
