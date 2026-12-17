@@ -4,3 +4,7 @@
 - 16/12 15:48 · Fábrica · ERRO: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/motor/node_modules/@remotion/cli/remotion-cli.js render Video /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/final.mp4 --props=/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-16_ele-quer-dizer-e-nao-sai/props.json --codec=h264 --gl=angle --concurrency=3
 - 16/12 16:48 · Fábrica · começou 2026-12-16_ele-quer-dizer-e-nao-sai
 - 16/12 17:29 · Fábrica · pronto 2026-12-16_ele-quer-dizer-e-nao-sai (43.14s) — aguardando revisão (revisao.jpg)
+- 17/12 06:39 · Fábrica · começou 2026-12-17_fofo_sera-que-eu-fiz-algo-errado
+- 17/12 06:42 · Fábrica · pronto 2026-12-17_fofo_sera-que-eu-fiz-algo-errado (Fofo, 47.22s) — aguardando revisão (revisao.jpg)
+- 17/12 06:42 · Fábrica · começou 2026-12-17_a-noite-que-nao-acaba
+- 17/12 07:09 · Fábrica · pronto 2026-12-17_a-noite-que-nao-acaba (50.41s) — aguardando revisão (revisao.jpg)
