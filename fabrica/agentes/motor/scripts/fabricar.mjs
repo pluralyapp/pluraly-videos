@@ -78,7 +78,7 @@ const lerRoteiro = (arquivo) => {
     // pedido do Yuri (18/11): final mais curto. A voz termina em "Essas e mais funções, só no Pluraly." e o vídeo acaba.
     // A chamada "Entre na lista de espera, link na bio." sai da NARRAÇÃO (continua na legenda do post e no cartão da tela).
     const extra = `Essas e mais funções, só no ${m.nome}.`;
-    if (passos[5] && !passos[5].includes('mais funções')) {
+    if (passos[5] && !passos[5].includes('mais funções') && !/siga o perfil/i.test(passos[5])) {
       if (m.cta && passos[5].includes(m.cta)) passos[5] = passos[5].replace(m.cta, extra).replace(/\s+/g, ' ').trim();
       else passos[5] = `${passos[5].replace(/\s+$/, '')} ${extra}`;
       passos[5] = passos[5].replace('Essa e muitas outras funções, só no', 'Essas e mais funções, só no');
@@ -169,25 +169,37 @@ const sintetizarSsml = async (sdk, cfg, texto, perfil) => {
 };
 
 const vozEdge = async (texto, wavPath, perfil = { voz: 'pt-BR-FranciscaNeural', estilo: null, rate: '-7%' }) => {
-  // Voz grátis na nuvem: edge-tts (mesma voz Francisca Neural do Azure, sem chave). Os tempos vêm por frase e as palavras são distribuídas pelo tamanho.
+  // Voz grátis na nuvem: edge-tts (Francisca Neural, sem chave). Para sincronizar a legenda, cada oração é sintetizada
+  // separada, a duração real do áudio de cada uma é medida, e as palavras são distribuídas só dentro da oração (curta).
   const tmp = wavPath.replace(/\.wav$/, '');
   const py = process.env.PYTHON || 'python3';
-  try {
-    execFileSync(py, ['-m', 'edge_tts', '--voice', perfil.voz.split(':')[0].replace('Thalita', 'Francisca'), `--rate=${perfil.rate}`, '--text', texto, '--write-media', `${tmp}.mp3`, '--write-subtitles', `${tmp}.vtt`], { stdio: 'inherit' });
-    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${tmp}.mp3`, '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', wavPath]);
-  } catch (e) { falhar(`edge-tts não gerou a voz: ${e?.message || e}`); }
-  const duracao = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wavPath]).toString());
-  const seg = (h) => { const [a, b, c] = h.replace(',', '.').split(':'); return Number(a) * 3600 + Number(b) * 60 + Number(c); };
-  const vtt = fs.readFileSync(`${tmp}.vtt`, 'utf8').replace(/\r/g, '');
-  const cues = [...vtt.matchAll(/(\d+:\d+:\d+[.,]\d+)\s+-->\s+(\d+:\d+:\d+[.,]\d+)\s*\n([\s\S]*?)(?=\n\n|$)/g)].map((m) => ({ ini: seg(m[1]), fim: seg(m[2]), texto: m[3].replace(/\n/g, ' ').trim() })).filter((c) => c.texto);
+  const voz = perfil.voz.split(':')[0].replace('Thalita', 'Francisca');
+  const partes = texto.replace(/\s+/g, ' ').trim().split(/(?<=[.!?;:…,])\s+/).filter((p) => /[\p{L}\p{N}]/u.test(p));
   const eventos = [];
-  for (const c of cues) {
-    const tk = tokens(c.texto);
-    const pesos = tk.map((t) => norm(t).length + 1.5);
-    const soma = pesos.reduce((a, b) => a + b, 0);
-    let acc = c.ini;
-    tk.forEach((t, i) => { const d = ((c.fim - c.ini) * pesos[i]) / soma; eventos.push({ texto: t, inicio: acc, fim: acc + d * 0.92 }); acc += d; });
-  }
+  const arquivos = [];
+  let t = 0;
+  const durOf = (f) => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
+  try {
+    partes.forEach((p, i) => {
+      const mp3 = `${tmp}_p${i}.mp3`, w = `${tmp}_p${i}.wav`;
+      execFileSync(py, ['-m', 'edge_tts', '--voice', voz, `--rate=${perfil.rate}`, '--text', p, '--write-media', mp3], { stdio: 'inherit' });
+      // tira o silêncio do começo e do fim: sobra só a fala
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.02,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.02,areverse', '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', w]);
+      const d = durOf(w);
+      const pausa = /[.!?…]$/.test(p) ? 0.30 : /[;:]$/.test(p) ? 0.22 : 0.14; // pausa natural depois da oração
+      const tk = tokens(p);
+      const pesos = tk.map((x) => norm(x).length + 1.2);
+      const soma = pesos.reduce((a, b) => a + b, 0);
+      let acc = t;
+      tk.forEach((x, k) => { const dd = (d * pesos[k]) / soma; eventos.push({ texto: x, inicio: acc, fim: acc + dd * 0.94 }); acc += dd; });
+      arquivos.push({ w, d, pausa: i === partes.length - 1 ? 0.25 : pausa });
+      t += d + (i === partes.length - 1 ? 0.25 : pausa);
+    });
+  } catch (e) { falhar(`edge-tts não gerou a voz: ${e?.message || e}`); }
+  const ins = arquivos.flatMap((a) => ['-i', a.w]);
+  const filtros = arquivos.map((a, i) => `[${i}]apad=pad_dur=${a.pausa}[a${i}]`).join(';');
+  execFileSync('ffmpeg', ['-v', 'error', '-y', ...ins, '-filter_complex', `${filtros};${arquivos.map((_, i) => `[a${i}]`).join('')}concat=n=${arquivos.length}:v=0:a=1[o]`, '-map', '[o]', '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', wavPath]);
+  const duracao = durOf(wavPath);
   if (!eventos.length) { const v = vozFake(texto, wavPath + '.tmp'); return { ...v, perfilUsado: perfil }; }
   return { eventos, duracao, perfilUsado: perfil };
 };
