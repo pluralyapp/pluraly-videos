@@ -1,2 +1,13 @@
-ERRO: ENOENT: no such file or directory, open '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/roteiros-prontos/104_tres-especialistas-nenhuma-conversa.md'
-prontos: 0
+começou 2026-12-17_fofo_tres-especialistas-nenhuma-conversa
+quadro 0/1074 (1s)
+quadro 120/1074 (15s)
+quadro 240/1074 (29s)
+quadro 360/1074 (43s)
+quadro 480/1074 (56s)
+quadro 600/1074 (70s)
+quadro 720/1074 (86s)
+quadro 840/1074 (100s)
+quadro 960/1074 (111s)
+Fofo pronto: /home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/videos/2026-12-17_fofo_tres-especialistas-nenhuma-conversa/final.mp4
+pronto 2026-12-17_fofo_tres-especialistas-nenhuma-conversa (Fofo, 44.75s) — aguardando revisão (revisao.jpg)
+prontos: 1
