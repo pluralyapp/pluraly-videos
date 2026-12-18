@@ -1,2 +1,3 @@
-# pedido de 2026-12-17 b (refaz o 104 com voz sincronizada e final mais curto)
-fofo 104_tres-especialistas-nenhuma-conversa.md
+# pedido de 2026-12-18
+fofo 108_o-barulho-que-doi.md
+caderno 109_o-sabado-sem-forma.md
