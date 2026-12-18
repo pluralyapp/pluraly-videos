@@ -26,8 +26,8 @@ O Plural é um aplicativo para famílias de crianças autistas. Ele reúne num s
 | Emoções | Carinhas para mostrar o que sente, respiração guiada |
 | Gatilhos e crises | Registro em poucos toques do que veio antes de cada crise |
 | Diário | Um minuto por dia: humor, sono, observações |
-| Escada dos alimentos | Tentativas com alimentos novos, sem pressão |
-| Lugares acolhedores | Mapa colaborativo: sala silenciosa, fila preferencial, equipe preparada |
+| Escada dos alimentos | Tentativas com alimentos novos, sem pressão, 118 |
+| Lugares acolhedores | Mapa colaborativo: sala silenciosa, fila preferencial, equipe preparada, 108 |
 | Comunidade anônima | Troca de experiências com reações de empatia |
 | Agenda de terapias e lembretes | Organiza a semana de quem cuida |
 | Premium (só se o tema pedir, sem falar de preço) | Comunicação alternativa (CAA) e relatório para levar à terapia |
@@ -315,28 +315,28 @@ Telas reais em `motor/public/telas/` (versão `-menina` para duplas b e d; os ad
 | Função | Dor de mãe que resolve | Tela(s) | Já usado em |
 |---|---|---|---|
 | Avisos da família (de longe) | Trabalho fora e não sei como ela está; cada adulto sabe só um pedaço | `avisos` | 14, 36, 58, 78, 98 |
-| Família com papéis e convites | Avó, pai, escola: cada um faz de um jeito | `familia-convites` (não usar `familia`) | 13, 34, 57, 86 |
-| Registro + relatório para a terapia | Travo quando a terapeuta pergunta como foi a semana | `relatorio`, `registro` | 15, 39, 60, 69, 74 |
-| Crises e gatilhos | Crise "do nada"; não sei o que veio antes | `registro`, `evolucao` | 05, 29, 46, 82 |
-| Histórias sociais (bonequinho) | Dentista, médico, cabelo, festa: medo do novo | `historias`, `historia-dentista` | 16, 33, 45, 70, 73 |
-| Estrelas e recompensas | O esforço dela passa em branco; só corrijo | `estrelas`, `trocar-estrelas` | 17, 31, 47, 79 |
-| Contagem de evento | "É hoje?" o dia inteiro antes de uma festa ou viagem | `evento` | 18, 41, 62, 88 |
-| Falar (cartões que falam) | Ele chora e eu não sei o que ele quer | `falar` | 19, 38, 59, 85 |
-| Como estou (emoções) | Não consegue dizer o que sente | `emocoes`, `sentir` | 04, 26, 48, 83 |
-| Timer com tema | Trocar de atividade, ir embora | `timer-princesa-*`, `timer-dino-*` | 01, 12, 30, 68, 72 |
-| Escada dos alimentos | Seletividade, mesa de briga | `escada` | 07, 27, 56, 84 |
-| Lugares acolhedores | Lugar novo, barulho, olhares | `lugares` | 08, 28, 44, 81 |
-| Comunidade (PRIORIDADE do Yuri) | Solidão de quem cuida; ninguém entende; família julga | `comunidade-salas`, `comunidade` | 09, 20, 49, 76, 96 |
+| Família com papéis e convites | Avó, pai, escola: cada um faz de um jeito | `familia-convites` (não usar `familia`) | 13, 34, 57, 86, 119 |
+| Registro + relatório para a terapia | Travo quando a terapeuta pergunta como foi a semana | `relatorio`, `registro` | 15, 39, 60, 69, 74, 115 |
+| Crises e gatilhos | Crise "do nada"; não sei o que veio antes | `registro`, `evolucao` | 05, 29, 46, 82, 106 |
+| Histórias sociais (bonequinho) | Dentista, médico, cabelo, festa: medo do novo | `historias`, `historia-dentista` | 16, 33, 45, 70, 73, 114 |
+| Estrelas e recompensas | O esforço dela passa em branco; só corrijo | `estrelas`, `trocar-estrelas` | 17, 31, 47, 79, 116 |
+| Contagem de evento | "É hoje?" o dia inteiro antes de uma festa ou viagem | `evento` | 18, 41, 62, 88, 109 |
+| Falar (cartões que falam) | Ele chora e eu não sei o que ele quer | `falar` | 19, 38, 59, 85, 105 |
+| Como estou (emoções) | Não consegue dizer o que sente | `emocoes`, `sentir` | 04, 26, 48, 83, 117 |
+| Timer com tema | Trocar de atividade, ir embora | `timer-princesa-*`, `timer-dino-*` | 01, 12, 30, 68, 72, 113 |
+| Escada dos alimentos | Seletividade, mesa de briga | `escada` | 07, 27, 56, 84, 118 |
+| Lugares acolhedores | Lugar novo, barulho, olhares | `lugares` | 08, 28, 44, 81, 108 |
+| Comunidade (PRIORIDADE do Yuri) | Solidão de quem cuida; ninguém entende; família julga | `comunidade-salas`, `comunidade` | 09, 20, 49, 76, 96, 110 |
 | Para você (cuidar de quem cuida) | Esgotamento da mãe, culpa | `para-voce` | 32, 51, 65, 91 |
 | Profissional para a mãe | Cuido de todos e ninguém cuida de mim | `profissionais-mae` | 21, 42, 66, 92 |
 | Profissionais e clínicas perto (para a criança) | Saiu o diagnóstico e não sei por onde começar; fila, ninguém conhece autismo | `perto`, `profissionais-crianca` | 22, 40, 61, 87 |
 | Constelação do dia (estrela que voa) | Cada tarefa é briga; ele não vê motivo para fazer | `crianca-rotina`, `crianca-inicio`, `inicio` | 23, 52, 67, 94 |
 | Aprender (textos curtos e confiáveis) | 2h da manhã no Google, cada site diz uma coisa | `aprender` | 24, 43, 63, 89 |
 | Agenda: consultas + lembretes junto com a rotina | Semana cheia de terapias; esqueci a consulta | `rotina-dia`, `consultas` | 25, 55, 80, 95 |
-| Direitos (BPC, CIPTEA, escola...) | Não sei o que é direito dela nem por onde começar | `direito-bpc`, `direito-ciptea`, `aprender` | 26, 50, 64, 90 |
-| Lumi (tirar dúvida a qualquer hora) | Dúvida às 23h, sem ninguém para perguntar | `lumi` | 35, 54, 75, 93 |
-| Consultas (pauta e tarefa de casa) | Saio da terapia e a orientação se perde; esqueço o que perguntar | `consultas` | 37, 53, 77, 97 |
-| Rotina visual e modo criança | Imprevisto, trocas, "o que vem depois" | `modo-crianca`, `crianca-inicio`, desenhada | 02, 03, 06, 10, 11, 71 |
+| Direitos (BPC, CIPTEA, escola...) | Não sei o que é direito dela nem por onde começar | `direito-bpc`, `direito-ciptea`, `aprender` | 26, 50, 64, 90, 112 |
+| Lumi (tirar dúvida a qualquer hora) | Dúvida às 23h, sem ninguém para perguntar | `lumi` | 35, 54, 75, 93, 111 |
+| Consultas (pauta e tarefa de casa) | Saio da terapia e a orientação se perde; esqueço o que perguntar | `consultas` | 37, 53, 77, 97, 104 |
+| Rotina visual e modo criança | Imprevisto, trocas, "o que vem depois" | `modo-crianca`, `crianca-inicio`, desenhada | 02, 03, 06, 10, 11, 71, 107 |
 
 ### B. Regras de conteúdo por função
 - **Avisos/família/relatório:** mostrar o alívio de quem cuida junto; crise NUNCA aparece em aviso (só "fez um registro").
