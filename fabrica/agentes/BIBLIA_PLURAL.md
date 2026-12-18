@@ -27,7 +27,7 @@ O Plural é um aplicativo para famílias de crianças autistas. Ele reúne num s
 | Gatilhos e crises | Registro em poucos toques do que veio antes de cada crise |
 | Diário | Um minuto por dia: humor, sono, observações |
 | Escada dos alimentos | Tentativas com alimentos novos, sem pressão, 118 |
-| Lugares acolhedores | Mapa colaborativo: sala silenciosa, fila preferencial, equipe preparada, 108 |
+| Lugares acolhedores | Mapa colaborativo: sala silenciosa, fila preferencial, equipe preparada |
 | Comunidade anônima | Troca de experiências com reações de empatia |
 | Agenda de terapias e lembretes | Organiza a semana de quem cuida |
 | Premium (só se o tema pedir, sem falar de preço) | Comunicação alternativa (CAA) e relatório para levar à terapia |
