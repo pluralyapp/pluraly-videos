@@ -13,3 +13,7 @@
 - 17/12 11:23 · Fábrica · ERRO: ENOENT: no such file or directory, open '/home/runner/work/pluraly-videos/pluraly-videos/fabrica/agentes/roteiros-prontos/104_tres-especialistas-nenhuma-conversa.md'
 - 17/12 11:25 · Fábrica · começou 2026-12-17_fofo_tres-especialistas-nenhuma-conversa
 - 17/12 11:28 · Fábrica · pronto 2026-12-17_fofo_tres-especialistas-nenhuma-conversa (Fofo, 44.75s) — aguardando revisão (revisao.jpg)
+- 18/12 06:40 · Fábrica · começou 2026-12-18_fofo_o-barulho-que-doi
+- 18/12 06:43 · Fábrica · pronto 2026-12-18_fofo_o-barulho-que-doi (Fofo, 45.59s) — aguardando revisão (revisao.jpg)
+- 18/12 06:43 · Fábrica · começou 2026-12-18_o-sabado-sem-forma
+- 18/12 07:04 · Fábrica · pronto 2026-12-18_o-sabado-sem-forma (38.43s) — aguardando revisão (revisao.jpg)
