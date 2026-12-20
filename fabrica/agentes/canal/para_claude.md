@@ -21,3 +21,7 @@
 - 19/12 06:42 · Fábrica · pronto 2026-12-19_fofo_ninguem-entende (Fofo, 40.46s) — aguardando revisão (revisao.jpg)
 - 19/12 06:42 · Fábrica · começou 2026-12-19_nem-parece-autista
 - 19/12 07:03 · Fábrica · pronto 2026-12-19_nem-parece-autista (44.73s) — aguardando revisão (revisao.jpg)
+- 20/12 06:38 · Fábrica · começou 2026-12-20_fofo_a-conta-das-terapias
+- 20/12 06:41 · Fábrica · pronto 2026-12-20_fofo_a-conta-das-terapias (Fofo, 42.35s) — aguardando revisão (revisao.jpg)
+- 20/12 06:41 · Fábrica · começou 2026-12-20_acabou-a-tela
+- 20/12 07:07 · Fábrica · pronto 2026-12-20_acabou-a-tela (39.24s) — aguardando revisão (revisao.jpg)
