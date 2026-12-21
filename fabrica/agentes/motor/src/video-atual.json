@@ -1,12 +1,12 @@
 {
-  "etiqueta": "AUTISMO E TROCAR DE ATIVIDADE",
-  "dupla": "b",
+  "etiqueta": "AUTISMO E A TERAPIA",
+  "dupla": "d",
   "cenas": [
     {
       "numero": 1,
       "inicio": 0,
-      "fim": 5.706,
-      "cenario": "sala",
+      "fim": 7.387,
+      "cenario": "consultorio",
       "hora": 9,
       "minuto": 0,
       "legendaY": 1305,
@@ -19,7 +19,7 @@
           "fy": 960
         },
         {
-          "em": 5.706,
+          "em": 7.387,
           "zoom": 1.05,
           "fx": 520,
           "fy": 940
@@ -60,9 +60,9 @@
     },
     {
       "numero": 2,
-      "inicio": 5.706,
-      "fim": 11.451,
-      "cenario": "sala",
+      "inicio": 7.387,
+      "fim": 11.386,
+      "cenario": "consultorio",
       "hora": 9,
       "minuto": 2,
       "legendaY": 1305,
@@ -76,7 +76,7 @@
           "dy": 10
         },
         {
-          "em": 5.745,
+          "em": 3.9989999999999997,
           "zoom": 1.16,
           "fx": 350,
           "fy": 650,
@@ -116,9 +116,9 @@
     },
     {
       "numero": 3,
-      "inicio": 11.451,
-      "fim": 20.745,
-      "cenario": "sala",
+      "inicio": 11.386,
+      "fim": 22.292,
+      "cenario": "cozinha",
       "hora": 9,
       "minuto": 5,
       "legendaY": 1305,
@@ -131,7 +131,7 @@
           "fy": 900
         },
         {
-          "em": 9.294,
+          "em": 10.906000000000002,
           "zoom": 1,
           "fx": 540,
           "fy": 960
@@ -170,9 +170,9 @@
     },
     {
       "numero": 4,
-      "inicio": 20.745,
-      "fim": 28.018,
-      "cenario": "sala",
+      "inicio": 22.292,
+      "fim": 27.287,
+      "cenario": "cozinha",
       "hora": 9,
       "minuto": 6,
       "legendaY": 1305,
@@ -185,7 +185,7 @@
           "fy": 960
         },
         {
-          "em": 7.273,
+          "em": 4.994999999999997,
           "zoom": 1.05,
           "fx": 520,
           "fy": 940
@@ -224,18 +224,8 @@
       "celular": {
         "tela": "rotina",
         "texto": {
-          "rotulo": "Tablet · faltam 5 min",
-          "tempo": "05:00",
-          "prints": [
-            "telas/timer-princesa-0.png",
-            "telas/timer-princesa-1.png",
-            "telas/timer-princesa-2.png",
-            "telas/timer-princesa-3.png",
-            "telas/timer-princesa-4.png",
-            "telas/timer-princesa-5.png"
-          ],
-          "printCartao": "telas/timer-princesa-2.png",
-          "durS": 7.273
+          "print": "telas/relatorio-menina.png",
+          "durS": 4.994999999999997
         },
         "em": 0.15,
         "x": 700,
@@ -249,9 +239,9 @@
     },
     {
       "numero": 5,
-      "inicio": 28.018,
-      "fim": 33.57,
-      "cenario": "sala",
+      "inicio": 27.287,
+      "fim": 32.842,
+      "cenario": "consultorio",
       "hora": 9,
       "minuto": 20,
       "legendaY": 1305,
@@ -264,7 +254,7 @@
           "fy": 960
         },
         {
-          "em": 5.552,
+          "em": 5.555,
           "zoom": 1.05,
           "fx": 520,
           "fy": 940
@@ -313,8 +303,8 @@
     },
     {
       "numero": 6,
-      "inicio": 33.57,
-      "fim": 39.24,
+      "inicio": 32.842,
+      "fim": 38.76,
       "cenario": "cartao",
       "hora": 9,
       "minuto": 20,
@@ -323,538 +313,540 @@
       "noite": false,
       "telaCartao": "rotina",
       "textoCartao": {
-        "rotulo": "Tablet · faltam 5 min",
-        "tempo": "05:00",
-        "printCartao": "telas/timer-princesa-2.png",
-        "print": "telas/timer-princesa-2.png"
+        "print": "telas/relatorio-menina.png"
       },
       "celularLayout": "centro"
     }
   ],
   "palavras": [
     {
-      "texto": "Eu",
+      "texto": "A",
       "inicio": 0,
-      "fim": 0.214
+      "fim": 0.136
     },
     {
-      "texto": "falo:",
-      "inicio": 0.228,
-      "fim": 0.576
+      "texto": "terapeuta",
+      "inicio": 0.145,
+      "fim": 0.774
     },
     {
-      "texto": "desliga",
-      "inicio": 0.818,
-      "fim": 1.403
-    },
-    {
-      "texto": "o",
-      "inicio": 1.441,
-      "fim": 1.598
-    },
-    {
-      "texto": "tablet.",
-      "inicio": 1.608,
-      "fim": 2.122
-    },
-    {
-      "texto": "E",
-      "inicio": 2.455,
-      "fim": 2.602
-    },
-    {
-      "texto": "ela",
-      "inicio": 2.612,
-      "fim": 2.894
-    },
-    {
-      "texto": "explode,",
-      "inicio": 2.912,
-      "fim": 3.462
+      "texto": "pergunta:",
+      "inicio": 0.815,
+      "fim": 1.383
     },
     {
       "texto": "como",
-      "inicio": 3.637,
-      "fim": 3.888
+      "inicio": 1.639,
+      "fim": 1.948
     },
     {
-      "texto": "se",
-      "inicio": 3.904,
-      "fim": 4.058
-    },
-    {
-      "texto": "eu",
-      "inicio": 4.068,
-      "fim": 4.223
-    },
-    {
-      "texto": "tivesse",
-      "inicio": 4.232,
-      "fim": 4.628
-    },
-    {
-      "texto": "tirado",
-      "inicio": 4.653,
-      "fim": 5
-    },
-    {
-      "texto": "o",
-      "inicio": 5.023,
-      "fim": 5.129
-    },
-    {
-      "texto": "chão.",
-      "inicio": 5.135,
-      "fim": 5.386
-    },
-    {
-      "texto": "Eu",
-      "inicio": 5.706,
-      "fim": 5.898
-    },
-    {
-      "texto": "odeio",
-      "inicio": 5.91,
-      "fim": 6.282
-    },
-    {
-      "texto": "ser",
-      "inicio": 6.306,
-      "fim": 6.558
+      "texto": "foi",
+      "inicio": 1.968,
+      "fim": 2.218
     },
     {
       "texto": "a",
-      "inicio": 6.574,
-      "fim": 6.706
+      "inicio": 2.234,
+      "fim": 2.365
     },
     {
-      "texto": "vilã",
-      "inicio": 6.714,
-      "fim": 7.026
+      "texto": "semana?",
+      "inicio": 2.373,
+      "fim": 2.802
+    },
+    {
+      "texto": "E",
+      "inicio": 3.129,
+      "fim": 3.271
+    },
+    {
+      "texto": "eu",
+      "inicio": 3.28,
+      "fim": 3.486
+    },
+    {
+      "texto": "travo.",
+      "inicio": 3.5,
+      "fim": 3.899
+    },
+    {
+      "texto": "Foi",
+      "inicio": 4.225,
+      "fim": 4.482
+    },
+    {
+      "texto": "tanta",
+      "inicio": 4.498,
+      "fim": 4.878
+    },
+    {
+      "texto": "coisa,",
+      "inicio": 4.902,
+      "fim": 5.282
+    },
+    {
+      "texto": "e",
+      "inicio": 5.446,
+      "fim": 5.566
+    },
+    {
+      "texto": "agora",
+      "inicio": 5.574,
+      "fim": 5.913
+    },
+    {
+      "texto": "não",
+      "inicio": 5.934,
+      "fim": 6.164
+    },
+    {
+      "texto": "lembro",
+      "inicio": 6.178,
+      "fim": 6.572
     },
     {
       "texto": "de",
-      "inicio": 7.046,
-      "fim": 7.238
+      "inicio": 6.597,
+      "fim": 6.772
     },
     {
-      "texto": "toda",
-      "inicio": 7.25,
-      "fim": 7.562
+      "texto": "nada.",
+      "inicio": 6.783,
+      "fim": 7.067
     },
     {
-      "texto": "tarde.",
-      "inicio": 7.582,
-      "fim": 7.953
+      "texto": "Parece",
+      "inicio": 7.387,
+      "fim": 7.734
+    },
+    {
+      "texto": "que",
+      "inicio": 7.756,
+      "fim": 7.958
+    },
+    {
+      "texto": "eu",
+      "inicio": 7.971,
+      "fim": 8.126
+    },
+    {
+      "texto": "não",
+      "inicio": 8.135,
+      "fim": 8.338
+    },
+    {
+      "texto": "presto",
+      "inicio": 8.351,
+      "fim": 8.698
+    },
+    {
+      "texto": "atenção.",
+      "inicio": 8.72,
+      "fim": 9.115
     },
     {
       "texto": "Mas",
-      "inicio": 8.277,
-      "fim": 8.501
-    },
-    {
-      "texto": "também",
-      "inicio": 8.515,
-      "fim": 8.899
-    },
-    {
-      "texto": "não",
-      "inicio": 8.923,
-      "fim": 9.147
-    },
-    {
-      "texto": "consigo",
-      "inicio": 9.161,
-      "fim": 9.598
-    },
-    {
-      "texto": "deixar",
-      "inicio": 9.626,
-      "fim": 10.009
-    },
-    {
-      "texto": "a",
-      "inicio": 10.034,
-      "fim": 10.151
-    },
-    {
-      "texto": "tela",
-      "inicio": 10.159,
-      "fim": 10.436
-    },
-    {
-      "texto": "para",
-      "inicio": 10.453,
-      "fim": 10.73
-    },
-    {
-      "texto": "sempre.",
-      "inicio": 10.748,
-      "fim": 11.131
-    },
-    {
-      "texto": "Parar",
-      "inicio": 11.451,
-      "fim": 11.801
-    },
-    {
-      "texto": "de",
-      "inicio": 11.823,
-      "fim": 12.004
-    },
-    {
-      "texto": "repente",
-      "inicio": 12.016,
-      "fim": 12.479
-    },
-    {
-      "texto": "é",
-      "inicio": 12.508,
-      "fim": 12.633
-    },
-    {
-      "texto": "difícil,",
-      "inicio": 12.64,
-      "fim": 13.104
-    },
-    {
-      "texto": "porque",
-      "inicio": 13.273,
-      "fim": 13.63
-    },
-    {
-      "texto": "ela",
-      "inicio": 13.653,
-      "fim": 13.862
-    },
-    {
-      "texto": "não",
-      "inicio": 13.875,
-      "fim": 14.083
-    },
-    {
-      "texto": "via",
-      "inicio": 14.097,
-      "fim": 14.305
-    },
-    {
-      "texto": "o",
-      "inicio": 14.319,
-      "fim": 14.428
-    },
-    {
-      "texto": "fim",
-      "inicio": 14.435,
-      "fim": 14.643
-    },
-    {
-      "texto": "chegando.",
-      "inicio": 14.657,
-      "fim": 15.113
-    },
-    {
-      "texto": "Ver",
-      "inicio": 15.442,
-      "fim": 15.675
-    },
-    {
-      "texto": "o",
-      "inicio": 15.69,
-      "fim": 15.811
-    },
-    {
-      "texto": "tempo",
-      "inicio": 15.819,
-      "fim": 16.162
-    },
-    {
-      "texto": "passar,",
-      "inicio": 16.184,
-      "fim": 16.583
-    },
-    {
-      "texto": "e",
-      "inicio": 16.748,
-      "fim": 16.885
-    },
-    {
-      "texto": "ser",
-      "inicio": 16.894,
-      "fim": 17.156
-    },
-    {
-      "texto": "avisada",
-      "inicio": 17.172,
-      "fim": 17.683
-    },
-    {
-      "texto": "antes,",
-      "inicio": 17.716,
-      "fim": 18.102
-    },
-    {
-      "texto": "ajuda",
-      "inicio": 18.266,
-      "fim": 18.624
-    },
-    {
-      "texto": "a",
-      "inicio": 18.646,
-      "fim": 18.773
-    },
-    {
-      "texto": "acabar",
-      "inicio": 18.781,
-      "fim": 19.196
-    },
-    {
-      "texto": "com",
-      "inicio": 19.223,
-      "fim": 19.465
-    },
-    {
-      "texto": "menos",
-      "inicio": 19.48,
-      "fim": 19.838
-    },
-    {
-      "texto": "choque.",
-      "inicio": 19.86,
-      "fim": 20.275
-    },
-    {
-      "texto": "Aqui",
-      "inicio": 20.745,
-      "fim": 21.052
-    },
-    {
-      "texto": "o",
-      "inicio": 21.072,
-      "fim": 21.202
-    },
-    {
-      "texto": "timer",
-      "inicio": 21.21,
-      "fim": 21.576
-    },
-    {
-      "texto": "mostra",
-      "inicio": 21.6,
-      "fim": 22.025
-    },
-    {
-      "texto": "quanto",
-      "inicio": 22.052,
-      "fim": 22.477
-    },
-    {
-      "texto": "falta,",
-      "inicio": 22.505,
-      "fim": 22.871
-    },
-    {
-      "texto": "com",
-      "inicio": 23.034,
-      "fim": 23.289
-    },
-    {
-      "texto": "aviso",
-      "inicio": 23.306,
-      "fim": 23.682
-    },
-    {
-      "texto": "antes",
-      "inicio": 23.706,
-      "fim": 24.083
-    },
-    {
-      "texto": "do",
-      "inicio": 24.107,
-      "fim": 24.302
-    },
-    {
-      "texto": "fim",
-      "inicio": 24.314,
-      "fim": 24.569
-    },
-    {
-      "texto": "e",
-      "inicio": 24.586,
-      "fim": 24.719
-    },
-    {
-      "texto": "som",
-      "inicio": 24.728,
-      "fim": 24.983
-    },
-    {
-      "texto": "calmo.",
-      "inicio": 24.999,
-      "fim": 25.376
-    },
-    {
-      "texto": "A",
-      "inicio": 25.7,
-      "fim": 25.822
-    },
-    {
-      "texto": "decisão",
-      "inicio": 25.83,
-      "fim": 26.284
-    },
-    {
-      "texto": "passa",
-      "inicio": 26.313,
-      "fim": 26.657
-    },
-    {
-      "texto": "a",
-      "inicio": 26.678,
-      "fim": 26.8
-    },
-    {
-      "texto": "ser",
-      "inicio": 26.808,
-      "fim": 27.041
-    },
-    {
-      "texto": "do",
-      "inicio": 27.056,
-      "fim": 27.233
-    },
-    {
-      "texto": "relógio.",
-      "inicio": 27.244,
-      "fim": 27.698
-    },
-    {
-      "texto": "Hoje",
-      "inicio": 28.018,
-      "fim": 28.316
-    },
-    {
-      "texto": "o",
-      "inicio": 28.335,
-      "fim": 28.461
-    },
-    {
-      "texto": "relógio",
-      "inicio": 28.469,
-      "fim": 28.938
-    },
-    {
-      "texto": "manda,",
-      "inicio": 28.968,
-      "fim": 29.323
-    },
-    {
-      "texto": "e",
-      "inicio": 29.486,
-      "fim": 29.62
+      "inicio": 9.44,
+      "fim": 9.67
     },
     {
       "texto": "eu",
-      "inicio": 29.628,
-      "fim": 29.823
+      "inicio": 9.685,
+      "fim": 9.86
     },
     {
-      "texto": "só",
-      "inicio": 29.835,
-      "fim": 30.029
+      "texto": "presto",
+      "inicio": 9.871,
+      "fim": 10.266
     },
     {
-      "texto": "confirmo.",
-      "inicio": 30.042,
-      "fim": 30.601
+      "texto": "o",
+      "inicio": 10.291,
+      "fim": 10.412
     },
     {
-      "texto": "Ela",
-      "inicio": 30.936,
-      "fim": 31.184
+      "texto": "tempo",
+      "inicio": 10.419,
+      "fim": 10.759
     },
     {
-      "texto": "ainda",
-      "inicio": 31.199,
-      "fim": 31.564
+      "texto": "todo.",
+      "inicio": 10.781,
+      "fim": 11.066
     },
     {
-      "texto": "reclama,",
-      "inicio": 31.588,
-      "fim": 32.07
+      "texto": "O",
+      "inicio": 11.386,
+      "fim": 11.505
     },
     {
-      "texto": "mas",
-      "inicio": 32.241,
-      "fim": 32.559
+      "texto": "que",
+      "inicio": 11.512,
+      "fim": 11.739
     },
     {
-      "texto": "desliga.",
-      "inicio": 32.579,
-      "fim": 33.2
-    },
-    {
-      "texto": "Avisar",
-      "inicio": 33.57,
-      "fim": 33.977
-    },
-    {
-      "texto": "antes",
-      "inicio": 34.003,
-      "fim": 34.353
-    },
-    {
-      "texto": "também",
-      "inicio": 34.375,
-      "fim": 34.782
+      "texto": "ajuda",
+      "inicio": 11.753,
+      "fim": 12.087
     },
     {
       "texto": "é",
-      "inicio": 34.808,
-      "fim": 34.932
+      "inicio": 12.109,
+      "fim": 12.227
     },
     {
-      "texto": "carinho.",
-      "inicio": 34.94,
-      "fim": 35.403
+      "texto": "anotar",
+      "inicio": 12.235,
+      "fim": 12.623
     },
     {
-      "texto": "Essas",
-      "inicio": 35.733,
-      "fim": 36.13
+      "texto": "na",
+      "inicio": 12.648,
+      "fim": 12.82
+    },
+    {
+      "texto": "hora,",
+      "inicio": 12.831,
+      "fim": 13.112
+    },
+    {
+      "texto": "mesmo",
+      "inicio": 13.27,
+      "fim": 13.642
+    },
+    {
+      "texto": "pouquinho.",
+      "inicio": 13.665,
+      "fim": 14.277
+    },
+    {
+      "texto": "Um",
+      "inicio": 14.616,
+      "fim": 14.796
+    },
+    {
+      "texto": "papel",
+      "inicio": 14.808,
+      "fim": 15.157
+    },
+    {
+      "texto": "na",
+      "inicio": 15.179,
+      "fim": 15.359
+    },
+    {
+      "texto": "geladeira",
+      "inicio": 15.371,
+      "fim": 15.945
+    },
+    {
+      "texto": "já",
+      "inicio": 15.982,
+      "fim": 16.162
+    },
+    {
+      "texto": "serve.",
+      "inicio": 16.173,
+      "fim": 16.522
+    },
+    {
+      "texto": "Porque",
+      "inicio": 16.845,
+      "fim": 17.216
+    },
+    {
+      "texto": "a",
+      "inicio": 17.24,
+      "fim": 17.354
+    },
+    {
+      "texto": "memória",
+      "inicio": 17.361,
+      "fim": 17.784
+    },
+    {
+      "texto": "apaga",
+      "inicio": 17.811,
+      "fim": 18.132
+    },
+    {
+      "texto": "os",
+      "inicio": 18.152,
+      "fim": 18.317
+    },
+    {
+      "texto": "detalhes,",
+      "inicio": 18.328,
+      "fim": 18.803
     },
     {
       "texto": "e",
-      "inicio": 36.155,
-      "fim": 36.296
+      "inicio": 18.973,
+      "fim": 19.081
     },
     {
-      "texto": "mais",
-      "inicio": 36.305,
-      "fim": 36.638
+      "texto": "é",
+      "inicio": 19.088,
+      "fim": 19.195
     },
     {
-      "texto": "funções,",
-      "inicio": 36.659,
-      "fim": 37.184
+      "texto": "com",
+      "inicio": 19.202,
+      "fim": 19.408
     },
     {
-      "texto": "só",
-      "inicio": 37.358,
-      "fim": 37.563
+      "texto": "os",
+      "inicio": 19.421,
+      "fim": 19.578
     },
     {
-      "texto": "no",
-      "inicio": 37.576,
-      "fim": 37.781
+      "texto": "detalhes",
+      "inicio": 19.588,
+      "fim": 20.038
     },
     {
-      "texto": "Pluraly.",
-      "inicio": 37.794,
-      "fim": 38.319
+      "texto": "que",
+      "inicio": 20.067,
+      "fim": 20.272
+    },
+    {
+      "texto": "a",
+      "inicio": 20.285,
+      "fim": 20.393
+    },
+    {
+      "texto": "terapeuta",
+      "inicio": 20.4,
+      "fim": 20.899
+    },
+    {
+      "texto": "ajusta",
+      "inicio": 20.931,
+      "fim": 21.284
+    },
+    {
+      "texto": "o",
+      "inicio": 21.306,
+      "fim": 21.414
+    },
+    {
+      "texto": "caminho.",
+      "inicio": 21.421,
+      "fim": 21.822
+    },
+    {
+      "texto": "Aqui",
+      "inicio": 22.292,
+      "fim": 22.572
+    },
+    {
+      "texto": "os",
+      "inicio": 22.589,
+      "fim": 22.761
+    },
+    {
+      "texto": "registros",
+      "inicio": 22.772,
+      "fim": 23.321
+    },
+    {
+      "texto": "viram",
+      "inicio": 23.356,
+      "fim": 23.689
+    },
+    {
+      "texto": "um",
+      "inicio": 23.71,
+      "fim": 23.882
+    },
+    {
+      "texto": "relatório",
+      "inicio": 23.893,
+      "fim": 24.442
+    },
+    {
+      "texto": "da",
+      "inicio": 24.477,
+      "fim": 24.649
+    },
+    {
+      "texto": "semana,",
+      "inicio": 24.66,
+      "fim": 25.047
+    },
+    {
+      "texto": "pronto",
+      "inicio": 25.211,
+      "fim": 25.577
+    },
+    {
+      "texto": "para",
+      "inicio": 25.601,
+      "fim": 25.865
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 25.882,
+      "fim": 26.299
+    },
+    {
+      "texto": "na",
+      "inicio": 26.326,
+      "fim": 26.488
+    },
+    {
+      "texto": "consulta.",
+      "inicio": 26.499,
+      "fim": 26.967
+    },
+    {
+      "texto": "Hoje",
+      "inicio": 27.287,
+      "fim": 27.558
+    },
+    {
+      "texto": "cheguei",
+      "inicio": 27.576,
+      "fim": 28.003
+    },
+    {
+      "texto": "com",
+      "inicio": 28.031,
+      "fim": 28.25
+    },
+    {
+      "texto": "a",
+      "inicio": 28.264,
+      "fim": 28.378
+    },
+    {
+      "texto": "semana",
+      "inicio": 28.386,
+      "fim": 28.761
+    },
+    {
+      "texto": "inteira",
+      "inicio": 28.785,
+      "fim": 29.213
+    },
+    {
+      "texto": "na",
+      "inicio": 29.24,
+      "fim": 29.407
+    },
+    {
+      "texto": "mão.",
+      "inicio": 29.418,
+      "fim": 29.637
+    },
+    {
+      "texto": "E",
+      "inicio": 29.951,
+      "fim": 30.062
+    },
+    {
+      "texto": "a",
+      "inicio": 30.069,
+      "fim": 30.18
+    },
+    {
+      "texto": "terapeuta",
+      "inicio": 30.187,
+      "fim": 30.701
+    },
+    {
+      "texto": "ouviu",
+      "inicio": 30.734,
+      "fim": 31.047
+    },
+    {
+      "texto": "o",
+      "inicio": 31.067,
+      "fim": 31.178
+    },
+    {
+      "texto": "que",
+      "inicio": 31.185,
+      "fim": 31.397
+    },
+    {
+      "texto": "realmente",
+      "inicio": 31.41,
+      "fim": 31.925
+    },
+    {
+      "texto": "aconteceu.",
+      "inicio": 31.958,
+      "fim": 32.472
+    },
+    {
+      "texto": "Quem",
+      "inicio": 32.842,
+      "fim": 33.114
+    },
+    {
+      "texto": "cuida",
+      "inicio": 33.132,
+      "fim": 33.457
+    },
+    {
+      "texto": "também",
+      "inicio": 33.477,
+      "fim": 33.855
+    },
+    {
+      "texto": "precisa",
+      "inicio": 33.879,
+      "fim": 34.308
+    },
+    {
+      "texto": "de",
+      "inicio": 34.336,
+      "fim": 34.503
+    },
+    {
+      "texto": "apoio.",
+      "inicio": 34.514,
+      "fim": 34.839
+    },
+    {
+      "texto": "Siga",
+      "inicio": 35.16,
+      "fim": 35.504
+    },
+    {
+      "texto": "o",
+      "inicio": 35.526,
+      "fim": 35.672
+    },
+    {
+      "texto": "perfil,",
+      "inicio": 35.682,
+      "fim": 36.159
+    },
+    {
+      "texto": "dica",
+      "inicio": 36.33,
+      "fim": 36.707
+    },
+    {
+      "texto": "nova",
+      "inicio": 36.731,
+      "fim": 37.108
+    },
+    {
+      "texto": "todo",
+      "inicio": 37.132,
+      "fim": 37.509
+    },
+    {
+      "texto": "dia.",
+      "inicio": 37.533,
+      "fim": 37.837
     }
   ],
   "audio": "audio/narracao.wav",
-  "duracao": 39.24,
+  "duracao": 38.76,
   "marca": {
     "nome": "Pluraly",
     "cta": "Entre na lista de espera, link na bio."

@@ -25,3 +25,7 @@
 - 20/12 06:41 · Fábrica · pronto 2026-12-20_fofo_a-conta-das-terapias (Fofo, 42.35s) — aguardando revisão (revisao.jpg)
 - 20/12 06:41 · Fábrica · começou 2026-12-20_acabou-a-tela
 - 20/12 07:07 · Fábrica · pronto 2026-12-20_acabou-a-tela (39.24s) — aguardando revisão (revisao.jpg)
+- 21/12 06:39 · Fábrica · começou 2026-12-21_fofo_ele-chorou-antes-de-entrar
+- 21/12 06:42 · Fábrica · pronto 2026-12-21_fofo_ele-chorou-antes-de-entrar (Fofo, 39.49s) — aguardando revisão (revisao.jpg)
+- 21/12 06:42 · Fábrica · começou 2026-12-21_a-semana-que-eu-nao-lembrei
+- 21/12 07:36 · Fábrica · pronto 2026-12-21_a-semana-que-eu-nao-lembrei (38.76s) — aguardando revisão (revisao.jpg)
