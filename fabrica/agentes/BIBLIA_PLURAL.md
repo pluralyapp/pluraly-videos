@@ -327,12 +327,12 @@ Telas reais em `motor/public/telas/` (versão `-menina` para duplas b e d; os ad
 | Escada dos alimentos | Seletividade, mesa de briga | `escada` | 07, 27, 56, 84, 118 |
 | Lugares acolhedores | Lugar novo, barulho, olhares | `lugares` | 08, 28, 44, 81, 108 |
 | Comunidade (PRIORIDADE do Yuri) | Solidão de quem cuida; ninguém entende; família julga | `comunidade-salas`, `comunidade` | 09, 20, 49, 76, 96, 110 |
-| Para você (cuidar de quem cuida) | Esgotamento da mãe, culpa | `para-voce` | 32, 51, 65, 91 |
-| Profissional para a mãe | Cuido de todos e ninguém cuida de mim | `profissionais-mae` | 21, 42, 66, 92 |
-| Profissionais e clínicas perto (para a criança) | Saiu o diagnóstico e não sei por onde começar; fila, ninguém conhece autismo | `perto`, `profissionais-crianca` | 22, 40, 61, 87 |
-| Constelação do dia (estrela que voa) | Cada tarefa é briga; ele não vê motivo para fazer | `crianca-rotina`, `crianca-inicio`, `inicio` | 23, 52, 67, 94 |
-| Aprender (textos curtos e confiáveis) | 2h da manhã no Google, cada site diz uma coisa | `aprender` | 24, 43, 63, 89 |
-| Agenda: consultas + lembretes junto com a rotina | Semana cheia de terapias; esqueci a consulta | `rotina-dia`, `consultas` | 25, 55, 80, 95 |
+| Para você (cuidar de quem cuida) | Esgotamento da mãe, culpa | `para-voce` | 32, 51, 65, 91, 120 |
+| Profissional para a mãe | Cuido de todos e ninguém cuida de mim | `profissionais-mae` | 21, 42, 66, 92, 125 |
+| Profissionais e clínicas perto (para a criança) | Saiu o diagnóstico e não sei por onde começar; fila, ninguém conhece autismo | `perto`, `profissionais-crianca` | 22, 40, 61, 87, 121 |
+| Constelação do dia (estrela que voa) | Cada tarefa é briga; ele não vê motivo para fazer | `crianca-rotina`, `crianca-inicio`, `inicio` | 23, 52, 67, 94, 122 |
+| Aprender (textos curtos e confiáveis) | 2h da manhã no Google, cada site diz uma coisa | `aprender` | 24, 43, 63, 89, 123 |
+| Agenda: consultas + lembretes junto com a rotina | Semana cheia de terapias; esqueci a consulta | `rotina-dia`, `consultas` | 25, 55, 80, 95, 124 |
 | Direitos (BPC, CIPTEA, escola...) | Não sei o que é direito dela nem por onde começar | `direito-bpc`, `direito-ciptea`, `aprender` | 26, 50, 64, 90, 112 |
 | Lumi (tirar dúvida a qualquer hora) | Dúvida às 23h, sem ninguém para perguntar | `lumi` | 35, 54, 75, 93, 111 |
 | Consultas (pauta e tarefa de casa) | Saio da terapia e a orientação se perde; esqueço o que perguntar | `consultas` | 37, 53, 77, 97, 104 |
