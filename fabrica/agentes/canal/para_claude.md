@@ -29,3 +29,7 @@
 - 21/12 06:42 · Fábrica · pronto 2026-12-21_fofo_ele-chorou-antes-de-entrar (Fofo, 39.49s) — aguardando revisão (revisao.jpg)
 - 21/12 06:42 · Fábrica · começou 2026-12-21_a-semana-que-eu-nao-lembrei
 - 21/12 07:36 · Fábrica · pronto 2026-12-21_a-semana-que-eu-nao-lembrei (38.76s) — aguardando revisão (revisao.jpg)
+- 22/12 06:39 · Fábrica · começou 2026-12-22_fofo_ele-acertou-e-eu-nao-vi
+- 22/12 06:42 · Fábrica · pronto 2026-12-22_fofo_ele-acertou-e-eu-nao-vi (Fofo, 42.18s) — aguardando revisão (revisao.jpg)
+- 22/12 06:42 · Fábrica · começou 2026-12-22_ela-chorou-e-eu-nao-sabia-por-que
+- 22/12 06:55 · Fábrica · pronto 2026-12-22_ela-chorou-e-eu-nao-sabia-por-que (40.43s) — aguardando revisão (revisao.jpg)
