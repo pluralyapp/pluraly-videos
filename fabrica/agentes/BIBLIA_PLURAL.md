@@ -354,3 +354,9 @@ Telas reais em `motor/public/telas/` (versão `-menina` para duplas b e d; os ad
 - Final: UMA frase de fechamento. Se o passo 6 já termina com "Siga o perfil…", a fábrica NÃO acrescenta "Essas e mais funções, só no Pluraly."
 - Tela final do Plural mais curta: Fofo segura 0,8 s depois da última palavra (era 1,4); Caderno 1,4 s (era 2,6).
 - Como pedir ajustes: o Yuri fala no chat o que arrumar; o Claude muda o código/regra em `fabrica/` e registra aqui.
+
+## Vídeos enviados pelo Yuri (regra de 22/12/2026)
+
+- Vídeo pronto que o Yuri manda vai para as redes com o arquivo ORIGINAL: nunca recomprimir, reduzir bitrate, mudar quadros por segundo ou resolução.
+- Se uma rede ou ferramenta recusar o arquivo pelo tamanho, avisar o Yuri antes de mexer nele.
+- Esses arquivos ficam em `anuncios/`, fora da fila diária de `videos/`.
