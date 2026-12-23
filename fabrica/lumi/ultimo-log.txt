@@ -1,2 +1,18 @@
+001_copo-azul duração 53.59
+voz -17.1 dB; trilha sob a voz -29.4 dB
+001_copo-azul 3215 quadros em 98 s
+002_cinco-minutos duração 55.81
 voz -17.0 dB; trilha sob a voz -29.3 dB
-005_banana 2883 quadros em 142 s
+002_cinco-minutos 3348 quadros em 92 s
+003_escola-otimo duração 53.04
+voz -17.1 dB; trilha sob a voz -29.1 dB
+003_escola-otimo 3182 quadros em 89 s
+004_nao-olhou duração 53.2
+voz -17.0 dB; trilha sob a voz -29.5 dB
+004_nao-olhou 3192 quadros em 84 s
+005_banana duração 55.04
+voz -17.0 dB; trilha sob a voz -29.2 dB
+005_banana 3302 quadros em 88 s
+006_etiqueta duração 53.81
+voz -17.0 dB; trilha sob a voz -29.3 dB
+006_etiqueta 3228 quadros em 87 s
