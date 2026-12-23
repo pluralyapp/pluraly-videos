@@ -1,2 +1,5 @@
-voz -17.1 dB; trilha sob a voz -29.5 dB
-001_copo-azul 2796 quadros em 125 s
+002_cinco-minutos duração 48.83
+003_escola-otimo duração 46.06
+004_nao-olhou duração 46.22
+005_banana duração 47.7
+006_etiqueta duração 46.83
