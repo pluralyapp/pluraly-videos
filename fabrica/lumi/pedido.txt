@@ -1,7 +1,2 @@
-# convite do app no final (22/12)
-video 001_copo-azul.json
-video 002_cinco-minutos.json
-video 003_escola-otimo.json
-video 004_nao-olhou.json
-video 005_banana.json
-video 006_etiqueta.json
+# 23/12: Lumi explica do dia (18h)
+video 007_secador.json

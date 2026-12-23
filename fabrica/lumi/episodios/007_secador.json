@@ -1,0 +1,153 @@
+{
+ "id": "007_secador",
+ "etiqueta": "BARULHO",
+ "capa": [
+  "DOIS MINUTOS",
+  "DE SECADOR.",
+  "*PARECE SIRENE.*"
+ ],
+ "capaSub": "qual barulho derruba aí?",
+ "crianca": "caio",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "O secador dura dois minutos. Pra muita criança autista, parece uma sirene.",
+   "objeto": "som",
+   "cor": "laranja",
+   "destaque": "sirene",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar o Caio.",
+   "nome": "o Caio",
+   "gatilho": "caio",
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Domingo, banho tomado, cabelo molhado. A mãe pega o secador.",
+   "objeto": "som",
+   "cor": "laranja",
+   "palavra": "O SECADOR.",
+   "gatilho": "secador",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Ligou. E o Caio tapou os ouvidos.",
+   "palavra": "AAAH!",
+   "gatilho": "tapou",
+   "objeto": [
+    "som",
+    "laranja"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece manha.",
+   "baloes": [
+    "é só um secador!",
+    "são dois minutos",
+    "que exagero"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "dez",
+   "texto": "Entre cinco e sete em cada dez pessoas autistas passam por isso, em algum momento da vida.",
+   "quantos": 6,
+   "palavra": "5 A 7 EM 10",
+   "gatilho": "cinco",
+   "fonte": "Williams e cols., 2020 · revisão",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: sensibilidade a sons. O barulho pode chegar bem mais forte.",
+   "titulo": [
+    "SENSIBILIDADE",
+    "A SONS"
+   ],
+   "gatilho": "sensibilidade",
+   "nota": "chega mais forte",
+   "gatilhoNota": "forte",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: ligar baixinho, de longe.",
+   "numero": "1",
+   "titulo": "baixinho e de longe",
+   "gatilho": "longe",
+   "objeto": "som",
+   "cor": "azul",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: avisa antes, ele escolhe a hora, e pode pedir pra parar.",
+   "numero": "2",
+   "titulo": "ele no comando",
+   "passos": [
+    [
+     "relogio",
+     "amarelo",
+     "avisa"
+    ],
+    [
+     "ideia",
+     "lilas",
+     "escolhe"
+    ],
+    [
+     "certo",
+     "verde",
+     "pode parar"
+    ]
+   ],
+   "gatilhos": [
+    "avisa",
+    "escolhe",
+    "parar"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E o cabelo? Seca sozinho. Domingo é dia de cabelo bagunçado.",
+   "objeto": "casa",
+   "cor": "amarelo",
+   "palavra": "BAGUNÇADO!",
+   "gatilho": "bagunçado",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já fugiu do secador do cabeleireiro.",
+   "objeto": "som",
+   "cor": "laranja",
+   "pausa": 0.75,
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "Dois minutos de secador. Pra ele, parece sirene. 🔊\nO som pode chegar muito mais forte pra criança autista. Ligar baixinho, de longe, avisar antes e deixar ele pedir pra parar podem deixar o momento mais leve.\nQual barulho derruba na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "O secador de 2 minutos que parece sirene: autismo e barulho #shorts",
+ "base": "Williams, He, Cascio e Woynaroski (2020), Neurosci Biobehav Rev 121:1-17 (PMC7855558): 50 a 70% das pessoas autistas têm diminuição da tolerância a sons em algum momento da vida. Conferido na busca de 23/12/2026.",
+ "tela": "lumi"
+}
