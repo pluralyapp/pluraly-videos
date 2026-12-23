@@ -22,5 +22,5 @@ Fazer um episódio
 3. Conferir quadros: `python3 ver.py episodios/X.json trabalho/X saida.png` (precisa de playwright) ou tirar quadros do mp4 com ffmpeg, dois por fala. Cabeça da criança e Lumi não cobrem texto, cartão nem o rosto um do outro; nada cortado; desenho combina com a fala.
 4. Mudou o texto? Apague `trabalho/NNN_tema` antes, senão a voz antiga é reutilizada.
 
-Feitos: 001 copo azul · 002 cinco minutos · 003 ótimo na escola · 004 não olhou · 005 banana · 006 etiqueta
-Ideias: o secador do banheiro (barulho); o filme que ele sabe de cor; mudou o caminho da escola; "tá tudo bem?" (perguntas abertas); a fila do mercado; o corte de cabelo; a festa de aniversário; balançar as mãos; o tênis novo; a visita sem avisar; a hora de dormir; o não que vira crise; o cheiro da comida; o abraço que ela não quer.
+Feitos: 001 copo azul · 002 cinco minutos · 003 ótimo na escola · 004 não olhou · 005 banana · 006 etiqueta · 007 secador
+Ideias: o filme que ele sabe de cor; mudou o caminho da escola; "tá tudo bem?" (perguntas abertas); a fila do mercado; o corte de cabelo; a festa de aniversário; balançar as mãos; o tênis novo; a visita sem avisar; a hora de dormir; o não que vira crise; o cheiro da comida; o abraço que ela não quer.
