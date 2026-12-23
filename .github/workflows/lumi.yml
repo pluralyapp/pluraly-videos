@@ -1,0 +1,31 @@
+name: Lumi explica
+on:
+  workflow_dispatch:
+  push:
+    paths: ['fabrica/lumi/pedido.txt']
+permissions:
+  contents: write
+jobs:
+  lumi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Dependências
+        run: |
+          pip install -q edge-tts numpy scipy playwright
+          sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Fazer episódios
+        id: fab
+        continue-on-error: true
+        run: bash fabrica/lumi/fazer.sh 2>&1 | tee fabrica/lumi/ultimo-log.txt; exit ${PIPESTATUS[0]}
+      - name: Salvar
+        run: |
+          git config user.name pluralyapp
+          git config user.email pluralyapp@users.noreply.github.com
+          git add -A fabrica/lumi
+          git diff --cached --quiet || git commit -q -m "Lumi explica: resultado"
+          git pull --rebase -q && git push
+      - if: steps.fab.outcome == 'failure'
+        run: exit 1
