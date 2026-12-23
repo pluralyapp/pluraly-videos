@@ -1,25 +1,188 @@
 {
-  "id": "001_copo-azul",
-  "etiqueta": "PREVISIBILIDADE",
-  "capa": ["O COPO AZUL", "NÃO É UM COPO.", "*É O COPO.*"],
-  "capaSub": "tem um desses na sua casa?",
-  "crianca": "cachos",
-  "voz": {"nome": "pt-BR-FranciscaNeural", "rate": "+2%", "pitch": "+0Hz"},
-  "falas": [
-    {"cena": "capa", "texto": "Pra muita criança autista, o copo azul não é um copo. É o copo.", "pausa": 0.35, "objeto": "copo", "cor": "azul"},
-    {"cena": "troca", "texto": "Um dia, ele foi pra pia. E veio o verde.", "pausa": 0.35, "sai": ["copo", "azul"], "entra": ["copo", "verde"], "gatilho": "verde"},
-    {"cena": "compara", "texto": "Mesma água. Mesmo tamanho. Só mudou a cor.", "pausa": 0.65, "a": ["copo", "azul"], "b": ["copo", "verde"], "marcas": [["água", "ok"], ["tamanho", "ok"], ["cor", "x"]]},
-    {"cena": "reacao", "texto": "E o almoço acabou ali.", "pausa": 0.45, "humor": "crise", "palavra": "ACABOU.", "gatilho": "acabou"},
-    {"cena": "balao", "texto": "De fora, parece birra.", "pausa": 0.35, "baloes": ["é só um copo!", "que frescura...", "no meu tempo..."]},
-    {"cena": "pilha", "texto": "Mas olha o dia inteiro: já teve barulho, já teve etiqueta na camisa, já teve caminho diferente.", "pausa": 0.35, "itens": [["som", "barulho"], ["camiseta", "etiqueta"], ["caminho", "caminho"]]},
-    {"cena": "destaque", "texto": "O copo azul era a parte que não mudava.", "pausa": 0.45, "objeto": "copo", "cor": "azul", "palavra": "NÃO MUDAVA.", "gatilho": "não"},
-    {"cena": "nome", "texto": "Isso tem nome: insistência nas mesmas coisas. Pode ser um jeito de se sentir segura.", "pausa": 0.35, "titulo": ["INSISTÊNCIA NAS", "MESMAS COISAS"], "gatilho": "insistência", "nota": "um jeito de se sentir segura"},
-    {"cena": "dica", "texto": "Como ajudar? Primeiro: ter dois copos iguais.", "pausa": 0.25, "objeto": "copo", "cor": "azul", "numero": "1", "gatilho": "dois", "titulo": "dois iguais"},
-    {"cena": "aviso", "texto": "Segundo: avisar antes. Hoje o azul tá lavando, ele volta na janta.", "pausa": 0.35, "numero": "2", "titulo": "avisar antes", "passos": [["copo", "azul", "lavando"], ["relogio", "", "espera"], ["copo", "azul", "volta"]], "gatilhos": ["azul", "lavando", "volta"]},
-    {"cena": "humor", "texto": "Aí o verde até passa. Às vezes.", "pausa": 0.4, "objeto": "copo", "cor": "verde", "palavra": "ÀS VEZES.", "gatilho": "às"},
-    {"cena": "final", "texto": "Manda pra quem já procurou um copo azul pela casa inteira.", "pausa": 1.6, "objeto": "copo", "cor": "azul", "chamada": "segue a Lumi"}
-  ],
-  "legenda": "O copo azul não é um copo. É O copo. 💙\nPara muitas crianças autistas, o que não muda ajuda o resto do dia a caber.\nQual é o \"copo azul\" da sua casa? Conta aqui.\nManda pra quem já procurou o copo certo pela casa inteira.\n#autismo #maternidadeatipica #previsibilidade #maeatipica",
-  "tituloYoutube": "O copo azul não é um copo. É O copo #shorts",
-  "base": "DSM-5-TR, critério B2: insistência nas mesmas coisas, adesão inflexível a rotinas. As dicas são de manejo do dia a dia (previsibilidade e aviso antes da mudança), sem promessa de resultado."
+ "id": "001_copo-azul",
+ "etiqueta": "PREVISIBILIDADE",
+ "capa": [
+  "O COPO AZUL",
+  "NÃO É UM COPO.",
+  "*É O COPO.*"
+ ],
+ "capaSub": "tem um desses na sua casa?",
+ "crianca": "cachos",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Pra muita criança autista, o copo azul não é um copo. É o copo.",
+   "pausa": 0.35,
+   "objeto": "copo",
+   "cor": "azul"
+  },
+  {
+   "cena": "troca",
+   "texto": "Um dia, ele foi pra pia. E veio o verde.",
+   "pausa": 0.35,
+   "sai": [
+    "copo",
+    "azul"
+   ],
+   "entra": [
+    "copo",
+    "verde"
+   ],
+   "gatilho": "verde"
+  },
+  {
+   "cena": "compara",
+   "texto": "Mesma água. Mesmo tamanho. Só mudou a cor.",
+   "pausa": 0.65,
+   "a": [
+    "copo",
+    "azul"
+   ],
+   "b": [
+    "copo",
+    "verde"
+   ],
+   "marcas": [
+    [
+     "água",
+     "ok"
+    ],
+    [
+     "tamanho",
+     "ok"
+    ],
+    [
+     "cor",
+     "x"
+    ]
+   ]
+  },
+  {
+   "cena": "reacao",
+   "texto": "E o almoço acabou ali.",
+   "pausa": 0.45,
+   "humor": "crise",
+   "palavra": "ACABOU.",
+   "gatilho": "acabou"
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece birra.",
+   "pausa": 0.35,
+   "baloes": [
+    "é só um copo!",
+    "que frescura...",
+    "no meu tempo..."
+   ]
+  },
+  {
+   "cena": "pilha",
+   "texto": "Mas olha o dia inteiro: já teve barulho, já teve etiqueta na camisa, já teve caminho diferente.",
+   "pausa": 0.35,
+   "itens": [
+    [
+     "som",
+     "barulho"
+    ],
+    [
+     "camiseta",
+     "etiqueta"
+    ],
+    [
+     "caminho",
+     "caminho"
+    ]
+   ]
+  },
+  {
+   "cena": "destaque",
+   "texto": "O copo azul era a parte que não mudava.",
+   "pausa": 0.45,
+   "objeto": "copo",
+   "cor": "azul",
+   "palavra": "NÃO MUDAVA.",
+   "gatilho": "não"
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: insistência nas mesmas coisas. Pode ser um jeito de se sentir segura.",
+   "pausa": 0.35,
+   "titulo": [
+    "INSISTÊNCIA NAS",
+    "MESMAS COISAS"
+   ],
+   "gatilho": "insistência",
+   "nota": "um jeito de se sentir segura"
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: ter dois copos iguais.",
+   "pausa": 0.25,
+   "objeto": "copo",
+   "cor": "azul",
+   "numero": "1",
+   "gatilho": "dois",
+   "titulo": "dois iguais"
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: avisar antes. Hoje o azul tá lavando, ele volta na janta.",
+   "pausa": 0.35,
+   "numero": "2",
+   "titulo": "avisar antes",
+   "passos": [
+    [
+     "copo",
+     "azul",
+     "lavando"
+    ],
+    [
+     "relogio",
+     "",
+     "espera"
+    ],
+    [
+     "copo",
+     "azul",
+     "volta"
+    ]
+   ],
+   "gatilhos": [
+    "azul",
+    "lavando",
+    "volta"
+   ]
+  },
+  {
+   "cena": "humor",
+   "texto": "Aí o verde até passa. Às vezes.",
+   "pausa": 0.4,
+   "objeto": "copo",
+   "cor": "verde",
+   "palavra": "ÀS VEZES.",
+   "gatilho": "às"
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já procurou um copo azul pela casa inteira.",
+   "pausa": 0.75,
+   "objeto": "copo",
+   "cor": "azul",
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "O copo azul não é um copo. É O copo. 💙\nPara muitas crianças autistas, o que não muda ajuda o resto do dia a caber.\nQual é o \"copo azul\" da sua casa? Conta aqui.\nManda pra quem já procurou o copo certo pela casa inteira.\n#autismo #maternidadeatipica #previsibilidade #maeatipica",
+ "tituloYoutube": "O copo azul não é um copo. É O copo #shorts",
+ "base": "DSM-5-TR, critério B2: insistência nas mesmas coisas, adesão inflexível a rotinas. As dicas são de manejo do dia a dia (previsibilidade e aviso antes da mudança), sem promessa de resultado.",
+ "tela": "lumi"
 }

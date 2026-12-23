@@ -140,11 +140,17 @@
    "texto": "Manda pra quem já falou só mais cinco minutos umas dez vezes.",
    "objeto": "urso",
    "cor": "laranja",
-   "pausa": 1.6,
+   "pausa": 0.75,
    "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
   }
  ],
  "legenda": "\"Só mais cinco minutos.\" Pra muita criança autista, isso não é tempo. É susto. ⏳\nMinuto ninguém vê. Um timer que mostra o tempo sumindo e uma figura do que vem depois podem ajudar na troca.\nQual é a troca mais difícil aí na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
  "tituloYoutube": "Só mais cinco minutos: por que isso não funciona no autismo #shorts",
- "base": "Indiana Resource Center for Autism (IIDC), Transition Time: timer visual ajudou aluno autista na troca de atividade; suportes visuais aumentam previsibilidade. TEA Autism Toolkit, Visual Timer. Falar em 'pode ajudar'."
+ "base": "Indiana Resource Center for Autism (IIDC), Transition Time: timer visual ajudou aluno autista na troca de atividade; suportes visuais aumentam previsibilidade. TEA Autism Toolkit, Visual Timer. Falar em 'pode ajudar'.",
+ "tela": "lumi-menina"
 }

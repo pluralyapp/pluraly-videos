@@ -150,11 +150,17 @@
    "texto": "Manda pra quem tem criança de uma blusa só.",
    "objeto": "urso",
    "cor": "laranja",
-   "pausa": 1.6,
+   "pausa": 0.75,
    "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
   }
  ],
  "legenda": "Dois centímetros de etiqueta. Pra ela, parece lixa. ✂️\nO toque pode chegar muito mais forte pra criança autista: costura, gola, meia. Cortar a etiqueta e escolher a roupa na véspera podem deixar a manhã mais leve.\nQual é a \"blusa única\" da sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
  "tituloYoutube": "A etiqueta de 2 cm que parece lixa: autismo e roupa #shorts",
- "base": "DSM-5-TR, critério B4 (hiper-reatividade sensorial). Mikkelsen et al. (2016, PMC5481487): hipersensibilidade a texturas, por exemplo etiquetas de camisa. Kern et al. (2006)."
+ "base": "DSM-5-TR, critério B4 (hiper-reatividade sensorial). Mikkelsen et al. (2016, PMC5481487): hipersensibilidade a texturas, por exemplo etiquetas de camisa. Kern et al. (2006).",
+ "tela": "lumi-menina"
 }

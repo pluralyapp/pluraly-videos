@@ -140,11 +140,17 @@
    "texto": "Manda pra quem sempre come a banana que sobrou.",
    "objeto": "urso",
    "cor": "laranja",
-   "pausa": 1.6,
+   "pausa": 0.75,
    "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
   }
  ],
  "legenda": "Não é a banana. É a textura. 🍌\nPra muita criança autista, a comida mole, mista ou grudenta pesa mais no corpo. Olhar, tocar e cheirar já contam.\nSe a lista de comidas está ficando muito pequena ou ele está perdendo peso, converse com o pediatra.\nQual textura é proibida aí? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
  "tituloYoutube": "Não é a banana, é a textura: autismo e comida #shorts",
- "base": "Hubbard et al. (2014), PubMed 24928779: recusa por textura/consistência em 77,4% das crianças com TEA contra 36,2% das demais (53 e 58 crianças, 3 a 11 anos, relato dos pais). Chistol et al. (2018): sensibilidade oral ligada a mais recusas. Não dizer que comida encostada é específica do autismo: esse estudo não achou diferença."
+ "base": "Hubbard et al. (2014), PubMed 24928779: recusa por textura/consistência em 77,4% das crianças com TEA contra 36,2% das demais (53 e 58 crianças, 3 a 11 anos, relato dos pais). Chistol et al. (2018): sensibilidade oral ligada a mais recusas. Não dizer que comida encostada é específica do autismo: esse estudo não achou diferença.",
+ "tela": "lumi"
 }
