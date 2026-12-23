@@ -7,6 +7,7 @@ def abrir(p, ep, T):
     b = p.chromium.launch(executable_path=exe, args=['--no-sandbox', '--allow-file-access-from-files']); pg = b.new_page(viewport={'width': 1080, 'height': 1920})
     pg.on('pageerror', lambda e: print('ERRO', e, flush=True)); pg.goto('file://' + AQUI + '/pagina.html')
     pg.evaluate('([a,b])=>{window.EP=a;window.TP=b}', [json.load(open(ep, encoding='utf8')), json.load(open(T + '/tempos.json', encoding='utf8'))])
+    pg.evaluate("Promise.all([document.fonts.load('800 60px Sora'),document.fonts.load('700 60px Sora')]).then(()=>1)")
     for s in ('lumi.js', 'motor.js'): pg.add_script_tag(path=f'{AQUI}/{s}')
     pg.wait_for_function('window.READY', timeout=20000); return b, pg
 def parte(a):
