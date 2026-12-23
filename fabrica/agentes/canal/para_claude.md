@@ -33,3 +33,17 @@
 - 22/12 06:42 · Fábrica · pronto 2026-12-22_fofo_ele-acertou-e-eu-nao-vi (Fofo, 42.18s) — aguardando revisão (revisao.jpg)
 - 22/12 06:42 · Fábrica · começou 2026-12-22_ela-chorou-e-eu-nao-sabia-por-que
 - 22/12 06:55 · Fábrica · pronto 2026-12-22_ela-chorou-e-eu-nao-sabia-por-que (40.43s) — aguardando revisão (revisao.jpg)
+- 22/12 22:22 · Fábrica · começou 2026-12-22_fofo_a-conta-das-terapias
+- 22/12 22:24 · Fábrica · pronto 2026-12-22_fofo_a-conta-das-terapias (Fofo, 42.35s) — aguardando revisão (revisao.jpg)
+- 22/12 22:24 · Fábrica · começou 2026-12-22_fofo_ele-chorou-antes-de-entrar
+- 22/12 22:27 · Fábrica · pronto 2026-12-22_fofo_ele-chorou-antes-de-entrar (Fofo, 39.5s) — aguardando revisão (revisao.jpg)
+- 22/12 22:27 · Fábrica · começou 2026-12-22_fofo_ele-acertou-e-eu-nao-vi
+- 22/12 22:29 · Fábrica · pronto 2026-12-22_fofo_ele-acertou-e-eu-nao-vi (Fofo, 42.18s) — aguardando revisão (revisao.jpg)
+- 22/12 22:29 · Fábrica · começou 2026-12-22_fofo_acabou-a-tela
+- 22/12 22:32 · Fábrica · pronto 2026-12-22_fofo_acabou-a-tela (Fofo, 39.84s) — aguardando revisão (revisao.jpg)
+- 22/12 22:32 · Fábrica · começou 2026-12-22_fofo_nem-parece-autista
+- 22/12 22:34 · Fábrica · pronto 2026-12-22_fofo_nem-parece-autista (Fofo, 45.33s) — aguardando revisão (revisao.jpg)
+- 22/12 22:34 · Fábrica · começou 2026-12-22_fofo_a-semana-que-eu-nao-lembrei
+- 22/12 22:37 · Fábrica · pronto 2026-12-22_fofo_a-semana-que-eu-nao-lembrei (Fofo, 39.36s) — aguardando revisão (revisao.jpg)
+- 22/12 22:37 · Fábrica · começou 2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que
+- 22/12 22:39 · Fábrica · pronto 2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que (Fofo, 41.02s) — aguardando revisão (revisao.jpg)
