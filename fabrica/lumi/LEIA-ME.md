@@ -1,11 +1,26 @@
 # Lumi explica (formato aprovado pelo Yuri em 22/12/2026)
 
-- **A Lumi AJUDA a criança; ela nunca é a criança.** Quem vive a cena é a criança (`kid`); a Lumi voa ao lado, explica, consola e mostra a dica.
-- Criança do episódio: campo `"crianca"` = `cachos`, `curto`, `marias` ou `coque`. Alternar a cada episódio; ele/ela na narração bate com o desenho.
-- Voz: pt-BR-FranciscaNeural (aprovada). Vídeo 1080x1920, 60 qps, sem recomprimir.
-- Capa com contradição; cena; "isso tem nome"; duas dicas; humor leve; "manda pra quem..." e "segue a Lumi". Não vende o app.
-- "Muita criança autista", nunca "todo autista" nem "seu filho autista". Sem promessa, diagnóstico ou cura. Fonte no campo `base`.
-- Cabeça da criança e Lumi não cobrem texto, cartão nem o rosto um do outro.
+Regras do Yuri
+- **A Lumi é a especialista que AJUDA a criança; ela nunca é a criança.** Quem vive a cena é a criança; a Lumi voa ao lado, explica, consola e entrega a ferramenta.
+- Todo episódio tem a cena `intro`: "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar o/a <Nome>." Nunca chamar a Lumi de psicóloga, terapeuta, médica ou profissional.
+- **Criança diferente do episódio anterior**, com nome. Personagens: `cachos` (menino, sem nome), `lia`, `caio`, `nina`, `theo` (Théo), `bia`. Ele/ela na narração bate com o desenho.
+- **O app NUNCA aparece nem é citado** (nem tela, nem nome na narração). Às vezes a dica usa uma ideia que o app também tem: timer que mostra o tempo, carinhas de emoção, escada dos alimentos, cartões do que vem depois, registro do que veio antes da crise. A Lumi entrega isso como ferramenta comum.
+- Tema bom: um detalhe do dia a dia que muita mãe não percebe e que importa ("o copo azul").
+- Voz pt-BR-FranciscaNeural. Vídeo 1080x1920, 60 qps, 44 a 50 s, sem recomprimir.
+- "Muita criança autista" ou "tem criança autista que", nunca "todo autista" nem "seu filho autista". Sem promessa, diagnóstico, cura, remédio ou dose. Usar "pode ajudar", "pode ser". Fonte real no campo `base`; número só com fonte conferida na busca.
 
-Passos: `episodios/NNN_tema.json` → `pedido.txt` com `voz NNN_tema.json` (tempos da voz) → `python3 ver.py episodios/X.json trabalho/X saida.png` para conferir → `pedido.txt` com `video NNN_tema.json` → sai em `prontos/`.
-Mudou o texto? Apague `trabalho/NNN_tema` antes, senão a voz antiga é reutilizada.
+Estrutura (11 falas): capa (contradição, com "criança autista" na narração) → intro → cena do problema → reacao → balao ("De fora, parece...") → por quê (destaque, pilha, bateria, lupa ou dez) → nome → 1ª dica → 2ª dica → humor → final ("Manda pra quem...").
+
+Cenas do motor: capa, intro, fala, troca, compara, reacao, balao, pilha, bateria, lupa, dez, destaque, nome, dica (`um`: true = 1 objeto), timer, escada, carinhas, aviso (3 cartões; `normal`: true; `semSeta`), humor (`gosta`, `fica`), final.
+Objetos: copo, som, camiseta, caminho, relogio, coracao, aviaozinho, castelo, tenis, casa, banana, olho, ideia, carro, lapis, tesoura, lua, certo, cabana, lanche, urso, fila, bola, timer. Cores: azul, verde, rosa, amarelo, laranja, lilas, vermelho, cinza, madura.
+Copie a sintaxe de um episódio pronto. `gatilho` é uma palavra que existe na `texto` da fala; ela marca a hora em que o desenho entra. Não use nos JSON uma chave chamada `n`, `ini`, `fim` ou `palavras`.
+Palavras na tela curtas: título de dica até 22 letras, balão até 20, cartão até 12.
+
+Fazer um episódio
+1. `episodios/NNN_tema.json`.
+2. `pedido.txt`: 1ª linha comentário com a data, depois `video NNN_tema.json`; push. O GitHub faz em ~3 min e salva em `prontos/` (mp4, txt, _revisao.jpg).
+3. Conferir quadros: `python3 ver.py episodios/X.json trabalho/X saida.png` (precisa de playwright) ou tirar quadros do mp4 com ffmpeg, dois por fala. Cabeça da criança e Lumi não cobrem texto, cartão nem o rosto um do outro; nada cortado; desenho combina com a fala.
+4. Mudou o texto? Apague `trabalho/NNN_tema` antes, senão a voz antiga é reutilizada.
+
+Feitos: 001 copo azul · 002 cinco minutos · 003 ótimo na escola · 004 não olhou · 005 banana · 006 etiqueta
+Ideias: o secador do banheiro (barulho); o filme que ele sabe de cor; mudou o caminho da escola; "tá tudo bem?" (perguntas abertas); a fila do mercado; o corte de cabelo; a festa de aniversário; balançar as mãos; o tênis novo; a visita sem avisar; a hora de dormir; o não que vira crise; o cheiro da comida; o abraço que ela não quer.
