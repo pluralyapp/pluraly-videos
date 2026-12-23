@@ -1,0 +1,137 @@
+{
+ "id": "003_escola-otimo",
+ "etiqueta": "DEPOIS DA ESCOLA",
+ "capa": [
+  "NA ESCOLA,",
+  "FOI ÓTIMO.",
+  "*EM CASA, DESABOU.*"
+ ],
+ "capaSub": "acontece aí também?",
+ "crianca": "caio",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Tem criança autista que fica ótima na escola. E desaba em casa.",
+   "objeto": "bola",
+   "cor": "azul",
+   "destaque": "desaba",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje eu tô com o Caio.",
+   "nome": "o Caio",
+   "gatilho": "caio",
+   "pausa": 0.38
+  },
+  {
+   "cena": "bateria",
+   "texto": "Na escola, ele aguentou o barulho, aguentou a fila, aguentou o recreio.",
+   "itens": [
+    [
+     "som",
+     "barulho"
+    ],
+    [
+     "fila",
+     "fila"
+    ],
+    [
+     "bola",
+     "recreio"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Abriu a porta de casa. E zerou.",
+   "palavra": "ZEROU.",
+   "gatilho": "zerou",
+   "objeto": [
+    "bola",
+    "azul"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "Aí alguém fala: é só com você que ele faz isso.",
+   "baloes": [
+    "na escola ele é ótimo",
+    "é só com você...",
+    "tá te testando"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Pode ser porque, com você, ele não precisa segurar.",
+   "objeto": "coracao",
+   "cor": "rosa",
+   "palavra": "NÃO PRECISA.",
+   "gatilho": "não",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Esse esforço tem nome: camuflagem. É esconder o desconforto o dia todo. Cansa.",
+   "selo": "esse esforço tem nome",
+   "titulo": [
+    "CAMUFLAGEM"
+   ],
+   "gatilho": "camuflagem",
+   "nota": "esconder o desconforto cansa",
+   "gatilhoNota": "esconder",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: chegar em casa sem pergunta. Só um canto quietinho.",
+   "numero": "1",
+   "titulo": "chegada sem pergunta",
+   "gatilho": "sem",
+   "objeto": "cabana",
+   "cor": "lilas",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "carinhas",
+   "texto": "Segundo: quando a palavra não sai, ele mostra na carinha.",
+   "numero": "2",
+   "titulo": "mostrar na carinha",
+   "gatilho": "mostra",
+   "escolhe": 1,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E lanche. Lanche ajuda demais.",
+   "objeto": "lanche",
+   "cor": "laranja",
+   "pega": "lanche",
+   "palavra": "DEMAIS.",
+   "gatilho": "demais",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já ouviu que é só com você.",
+   "objeto": "bola",
+   "cor": "azul",
+   "pausa": 1.6,
+   "chamada": "segue a Lumi"
+  }
+ ],
+ "legenda": "Na escola foi tudo ótimo. Em casa, desabou. 💛\nTem criança autista que passa o dia segurando o desconforto e só solta onde se sente segura. Nem toda crise depois da aula vem disso, mas vale observar e conversar com a escola.\nComo é a chegada da escola aí? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Ótimo na escola, desaba em casa: o que pode ser no autismo #shorts",
+ "base": "Camuflagem (masking): NHS Leicestershire (leicspart.nhs.uk) e guia Hounslow; o termo 'after-school restraint collapse' é descritivo, não diagnóstico (Middletown Centre for Autism; Understood). Por isso 'pode ser'."
+}

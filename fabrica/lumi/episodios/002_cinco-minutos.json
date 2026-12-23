@@ -1,0 +1,150 @@
+{
+ "id": "002_cinco-minutos",
+ "etiqueta": "TEMPO",
+ "capa": [
+  "CINCO MINUTOS",
+  "NÃO É TEMPO.",
+  "*É SUSTO.*"
+ ],
+ "capaSub": "quantas vezes por dia?",
+ "crianca": "lia",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Pra muita criança autista, só mais cinco minutos não é tempo. É susto.",
+   "objeto": "castelo",
+   "cor": "azul",
+   "destaque": "susto",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar a Lia.",
+   "nome": "a Lia",
+   "gatilho": "lia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "fala",
+   "texto": "Ela tava no meio do castelo. E ouviu: acabou, vamos.",
+   "balao": "acabou, vamos!",
+   "gatilho": "acabou",
+   "objeto": [
+    "castelo",
+    "azul"
+   ],
+   "antes": "feliz",
+   "depois": "estranha",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Desabou tudo. O castelo e ela.",
+   "palavra": "DESABOU.",
+   "gatilho": "desabou",
+   "objeto": [
+    "castelo",
+    "azul"
+   ],
+   "giro": 0.5,
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece teimosia.",
+   "baloes": [
+    "é só um brinquedo!",
+    "eu avisei...",
+    "que teimosa"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Ela até ouviu o aviso. Só que minuto ninguém vê.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "palavra": "NINGUÉM VÊ.",
+   "gatilho": "ninguém",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: dificuldade de transição. Trocar de atividade pode pesar muito.",
+   "titulo": [
+    "DIFICULDADE",
+    "DE TRANSIÇÃO"
+   ],
+   "gatilho": "dificuldade",
+   "nota": "trocar de atividade pesa",
+   "gatilhoNota": "trocar",
+   "pausa": 0.38
+  },
+  {
+   "cena": "timer",
+   "texto": "Como ajudar? Primeiro: fazer o tempo aparecer. O vermelho vai sumindo. Sumiu, acabou.",
+   "numero": "1",
+   "titulo": "tempo que se vê",
+   "gatilho": "aparecer",
+   "zera": "sumiu",
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: mostrar o que vem depois. Castelo, sapato, casa da vó.",
+   "numero": "2",
+   "titulo": "mostrar o depois",
+   "passos": [
+    [
+     "castelo",
+     "azul",
+     "castelo"
+    ],
+    [
+     "tenis",
+     "rosa",
+     "sapato"
+    ],
+    [
+     "casa",
+     "laranja",
+     "casa da vó"
+    ]
+   ],
+   "gatilhos": [
+    "castelo",
+    "sapato",
+    "casa"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E o castelo fica montado. Isso não se negocia.",
+   "objeto": "castelo",
+   "cor": "azul",
+   "pega": "castelo",
+   "palavra": "NÃO SE NEGOCIA.",
+   "gatilho": "não",
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já falou só mais cinco minutos umas dez vezes.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pausa": 1.6,
+   "chamada": "segue a Lumi"
+  }
+ ],
+ "legenda": "\"Só mais cinco minutos.\" Pra muita criança autista, isso não é tempo. É susto. ⏳\nMinuto ninguém vê. Um timer que mostra o tempo sumindo e uma figura do que vem depois podem ajudar na troca.\nQual é a troca mais difícil aí na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Só mais cinco minutos: por que isso não funciona no autismo #shorts",
+ "base": "Indiana Resource Center for Autism (IIDC), Transition Time: timer visual ajudou aluno autista na troca de atividade; suportes visuais aumentam previsibilidade. TEA Autism Toolkit, Visual Timer. Falar em 'pode ajudar'."
+}

@@ -1,0 +1,162 @@
+{
+ "id": "004_nao-olhou",
+ "etiqueta": "OLHO NO OLHO",
+ "capa": [
+  "ELA NÃO OLHOU.",
+  "*MAS OUVIU TUDO.*"
+ ],
+ "capaSub": "já passou por isso?",
+ "crianca": "nina",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Tem criança autista que nem olha pra você. Mas ouviu tudo.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "destaque": "tudo",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Essa aqui é a Nina.",
+   "nome": "a Nina",
+   "gatilho": "nina",
+   "pausa": 0.38
+  },
+  {
+   "cena": "fala",
+   "texto": "A mãe contou o dia inteiro. E a Nina ali, olhando pro urso.",
+   "balao": "aí a vovó ligou...",
+   "gatilho": "contou",
+   "antes": "neutra",
+   "depois": "baixo",
+   "bracos": "abraca",
+   "bracosDepois": "abraca",
+   "abraca": [
+    "urso",
+    "laranja"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece que ela nem ligou.",
+   "baloes": [
+    "olha pra mim!",
+    "tá me ouvindo?",
+    "que mal-educada"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "pilha",
+   "texto": "Só que é muita coisa junta: olhar no olho, entender a fala, pensar na resposta.",
+   "itens": [
+    [
+     "olho",
+     "olhar"
+    ],
+    [
+     "som",
+     "entender"
+    ],
+    [
+     "ideia",
+     "pensar"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Olhar pro lado pode ajudar ela a pensar.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "palavra": "AJUDA A PENSAR.",
+   "gatilho": "pensar",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: desvio do olhar. Adulto também faz, quando a pergunta é difícil.",
+   "titulo": [
+    "DESVIO",
+    "DO OLHAR"
+   ],
+   "gatilho": "desvio",
+   "nota": "adulto também faz",
+   "gatilhoNota": "adulto",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: não exigir o olho no olho.",
+   "numero": "1",
+   "titulo": "sem exigir o olhar",
+   "gatilho": "não",
+   "objeto": "coracao",
+   "cor": "rosa",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: conversar lado a lado. No carro, desenhando, lavando o copo.",
+   "numero": "2",
+   "titulo": "lado a lado",
+   "passos": [
+    [
+     "carro",
+     "azul",
+     "no carro"
+    ],
+    [
+     "lapis",
+     "amarelo",
+     "desenhando"
+    ],
+    [
+     "copo",
+     "verde",
+     "na pia"
+    ]
+   ],
+   "gatilhos": [
+    "carro",
+    "desenhando",
+    "lavando"
+   ],
+   "normal": true,
+   "semSeta": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "Três dias depois, ela repete a conversa. Inteirinha.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pega": "depois",
+   "palavra": "INTEIRINHA.",
+   "gatilho": "inteirinha",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem vive falando: olha pra mim.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pausa": 1.6,
+   "chamada": "segue a Lumi"
+  }
+ ],
+ "legenda": "Ela não olhou. Mas ouviu tudo. 👀\nOlhar no olho, entender a fala e pensar na resposta, tudo ao mesmo tempo, pode ser demais. Desviar o olhar pode ajudar a pensar. Adulto também faz.\nOnde a conversa rende mais aí: no carro, desenhando ou na cozinha? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Ela não olhou, mas ouviu tudo: autismo e olho no olho #shorts",
+ "base": "Doherty-Sneddon, Riby e Whittle (2012, J Child Psychol Psychiatry): crianças autistas desviam mais o olhar conforme a pergunta fica difícil, como as demais; o desvio ajuda a administrar a carga mental."
+}

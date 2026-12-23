@@ -1,2 +1,6 @@
-# video v5 (Lumi ajuda a criança)
-video 001_copo-azul.json
+# voz ep. 002-006
+voz 002_cinco-minutos.json
+voz 003_escola-otimo.json
+voz 004_nao-olhou.json
+voz 005_banana.json
+voz 006_etiqueta.json

@@ -1,0 +1,149 @@
+{
+ "id": "005_banana",
+ "etiqueta": "COMIDA",
+ "capa": [
+  "NÃO É A BANANA.",
+  "*É A TEXTURA.*"
+ ],
+ "capaSub": "qual é a comida proibida aí?",
+ "crianca": "theo",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Muita criança autista não recusa a banana. Recusa a textura.",
+   "objeto": "banana",
+   "cor": "amarelo",
+   "destaque": "textura",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim almoçar com o Théo.",
+   "nome": "o Théo",
+   "gatilho": "théo",
+   "pausa": 0.38
+  },
+  {
+   "cena": "compara",
+   "texto": "Mesma fruta. Mesmo prato. Só que hoje ela veio molinha.",
+   "a": [
+    "banana",
+    "amarelo"
+   ],
+   "b": [
+    "banana",
+    "madura"
+   ],
+   "marcas": [
+    [
+     "fruta",
+     "ok"
+    ],
+    [
+     "prato",
+     "ok"
+    ],
+    [
+     "molinha",
+     "x"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "E o corpo dele disse: não.",
+   "palavra": "NÃO!",
+   "gatilho": "não",
+   "objeto": [
+    "banana",
+    "madura"
+   ],
+   "giro": 1,
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece frescura.",
+   "baloes": [
+    "é só provar!",
+    "na minha época...",
+    "que fresco"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "dez",
+   "texto": "Num estudo, mais de sete em cada dez crianças autistas recusavam comida pela textura.",
+   "n": 7,
+   "palavra": "7 EM CADA 10",
+   "gatilho": "sete",
+   "fonte": "Hubbard e cols., 2014 · relato dos pais",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: seletividade alimentar. O corpo sente a comida mais forte.",
+   "titulo": [
+    "SELETIVIDADE",
+    "ALIMENTAR"
+   ],
+   "gatilho": "seletividade",
+   "nota": "o corpo pode sentir mais forte",
+   "gatilhoNota": "corpo",
+   "pausa": 0.38
+  },
+  {
+   "cena": "escada",
+   "texto": "Como ajudar? Primeiro: subir uma escadinha. Olhar, tocar, cheirar, provar.",
+   "numero": "1",
+   "titulo": "um degrau por vez",
+   "degraus": [
+    "olhar",
+    "tocar",
+    "cheirar",
+    "provar"
+   ],
+   "objeto": "banana",
+   "cor": "amarelo",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Segundo: ele para no degrau que quiser. Sem pressão.",
+   "numero": "2",
+   "titulo": "sem pressão",
+   "gatilho": "sem",
+   "objeto": "coracao",
+   "cor": "rosa",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "Hoje ele cheirou. E saiu correndo. Valeu também.",
+   "objeto": "banana",
+   "cor": "amarelo",
+   "pega": "cheirou",
+   "palavra": "VALEU!",
+   "gatilho": "valeu",
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem sempre come a banana que sobrou.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pausa": 1.6,
+   "chamada": "segue a Lumi"
+  }
+ ],
+ "legenda": "Não é a banana. É a textura. 🍌\nPra muita criança autista, a comida mole, mista ou grudenta pesa mais no corpo. Olhar, tocar e cheirar já contam.\nSe a lista de comidas está ficando muito pequena ou ele está perdendo peso, converse com o pediatra.\nQual textura é proibida aí? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Não é a banana, é a textura: autismo e comida #shorts",
+ "base": "Hubbard et al. (2014), PubMed 24928779: recusa por textura/consistência em 77,4% das crianças com TEA contra 36,2% das demais (53 e 58 crianças, 3 a 11 anos, relato dos pais). Chistol et al. (2018): sensibilidade oral ligada a mais recusas. Não dizer que comida encostada é específica do autismo: esse estudo não achou diferença."
+}

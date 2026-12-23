@@ -1,0 +1,160 @@
+{
+ "id": "006_etiqueta",
+ "etiqueta": "ROUPA",
+ "capa": [
+  "DOIS CENTÍMETROS",
+  "DE ETIQUETA.",
+  "*PARECE LIXA.*"
+ ],
+ "capaSub": "quem já cortou todas?",
+ "crianca": "bia",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "A etiqueta tem dois centímetros. Pra muita criança autista, parece lixa.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "destaque": "lixa",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar a Bia.",
+   "nome": "a Bia",
+   "gatilho": "bia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Sete da manhã, todo mundo atrasado. E a blusa voou.",
+   "palavra": "VOOU!",
+   "gatilho": "voou",
+   "objeto": [
+    "camiseta",
+    "rosa"
+   ],
+   "voa": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece drama.",
+   "baloes": [
+    "é só uma blusa!",
+    "ontem ela usou",
+    "vai atrasar!"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "lupa",
+   "texto": "Mas chega bem perto. A costura risca, a etiqueta arranha, a gola aperta.",
+   "cor": "rosa",
+   "pontos": [
+    [
+     "costura",
+     "risca"
+    ],
+    [
+     "etiqueta",
+     "arranha"
+    ],
+    [
+     "gola",
+     "aperta"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "E ela pode sentir isso o dia inteiro.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "palavra": "O DIA INTEIRO.",
+   "gatilho": "dia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: hipersensibilidade ao toque. É comum no autismo.",
+   "titulo": [
+    "HIPERSENSIBILIDADE",
+    "AO TOQUE"
+   ],
+   "gatilho": "hipersensibilidade",
+   "nota": "é comum no autismo",
+   "gatilhoNota": "comum",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: cortar a etiqueta. E meia do avesso vale, sim.",
+   "numero": "1",
+   "titulo": "corta a etiqueta",
+   "gatilho": "cortar",
+   "objeto": "tesoura",
+   "cor": "vermelho",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: escolher na véspera. Ela toca, ela aprova, e todo mundo dorme.",
+   "numero": "2",
+   "titulo": "escolher na véspera",
+   "passos": [
+    [
+     "camiseta",
+     "rosa",
+     "toca"
+    ],
+    [
+     "certo",
+     "verde",
+     "aprova"
+    ],
+    [
+     "lua",
+     "amarelo",
+     "dorme"
+    ]
+   ],
+   "gatilhos": [
+    "toca",
+    "aprova",
+    "dorme"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E quando achar a blusa boa, compra cinco.",
+   "objeto": "camiseta",
+   "cor": "rosa",
+   "pega": "blusa",
+   "palavra": "CINCO!",
+   "gatilho": "cinco",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem tem criança de uma blusa só.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pausa": 1.6,
+   "chamada": "segue a Lumi"
+  }
+ ],
+ "legenda": "Dois centímetros de etiqueta. Pra ela, parece lixa. ✂️\nO toque pode chegar muito mais forte pra criança autista: costura, gola, meia. Cortar a etiqueta e escolher a roupa na véspera podem deixar a manhã mais leve.\nQual é a \"blusa única\" da sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "A etiqueta de 2 cm que parece lixa: autismo e roupa #shorts",
+ "base": "DSM-5-TR, critério B4 (hiper-reatividade sensorial). Mikkelsen et al. (2016, PMC5481487): hipersensibilidade a texturas, por exemplo etiquetas de camisa. Kern et al. (2006)."
+}
