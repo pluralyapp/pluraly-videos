@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 while read -r oque ep; do
   [ -z "$ep" ] && continue
   id="${ep%.json}"; T="trabalho/$id"; mkdir -p "$T"
-  python3 voz.py "episodios/$ep" "$T"
+  [ -f "$T/voz.wav" ] || python3 voz.py "episodios/$ep" "$T"
   [ "$oque" = "voz" ] && { rm -f "$T"/*.mp3; continue; }
   python3 som.py "episodios/$ep" "$T"
   python3 render.py "episodios/$ep" "$T"
