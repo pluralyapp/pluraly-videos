@@ -1,1 +1,2 @@
-001_copo-azul duração 46.61
+voz -17.1 dB; trilha sob a voz -29.5 dB
+001_copo-azul 2796 quadros em 125 s
