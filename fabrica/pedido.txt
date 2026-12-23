@@ -1,8 +1,2 @@
-# 22/12: refaz os antigos já agendados com a animação nova
-historia usados/112_a-conta-das-terapias.md
-historia usados/114_ele-chorou-antes-de-entrar.md
-historia usados/116_ele-acertou-e-eu-nao-vi.md
-historia usados/113_acabou-a-tela.md
-historia usados/111_nem-parece-autista.md
-historia usados/115_a-semana-que-eu-nao-lembrei.md
-historia usados/117_ela-chorou-e-eu-nao-sabia-por-que.md
+# 23/12: história do dia (14h)
+historia 118_mais-um-almoco-de-nao.md
