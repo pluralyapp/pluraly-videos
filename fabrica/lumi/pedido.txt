@@ -1,6 +1,3 @@
-# video ep. 002-006
-video 002_cinco-minutos.json
+# video 003 e 005
 video 003_escola-otimo.json
-video 004_nao-olhou.json
 video 005_banana.json
-video 006_etiqueta.json
