@@ -1,3 +1,2 @@
-# video 003 e 005
-video 003_escola-otimo.json
+# video 005 v2
 video 005_banana.json
