@@ -3,6 +3,7 @@
   "etiqueta": "PREVISIBILIDADE",
   "capa": ["O COPO AZUL", "NÃO É UM COPO.", "*É O COPO.*"],
   "capaSub": "tem um desses na sua casa?",
+  "crianca": "cachos",
   "voz": {"nome": "pt-BR-FranciscaNeural", "rate": "+2%", "pitch": "+0Hz"},
   "falas": [
     {"cena": "capa", "texto": "Pra muita criança autista, o copo azul não é um copo. É o copo.", "pausa": 0.35, "objeto": "copo", "cor": "azul"},
@@ -13,8 +14,8 @@
     {"cena": "pilha", "texto": "Mas olha o dia inteiro: já teve barulho, já teve etiqueta na camisa, já teve caminho diferente.", "pausa": 0.35, "itens": [["som", "barulho"], ["camiseta", "etiqueta"], ["caminho", "caminho"]]},
     {"cena": "destaque", "texto": "O copo azul era a parte que não mudava.", "pausa": 0.45, "objeto": "copo", "cor": "azul", "palavra": "NÃO MUDAVA.", "gatilho": "não"},
     {"cena": "nome", "texto": "Isso tem nome: insistência nas mesmas coisas. Pode ser um jeito de se sentir segura.", "pausa": 0.35, "titulo": ["INSISTÊNCIA NAS", "MESMAS COISAS"], "gatilho": "insistência", "nota": "um jeito de se sentir segura"},
-    {"cena": "dica", "texto": "O que costuma ajudar? Ter dois copos iguais.", "pausa": 0.25, "objeto": "copo", "cor": "azul", "numero": "1", "gatilho": "dois", "titulo": "dois iguais"},
-    {"cena": "aviso", "texto": "E avisar antes: hoje o azul tá lavando, ele volta na janta.", "pausa": 0.35, "numero": "2", "titulo": "avisar antes", "passos": [["copo", "azul", "lavando"], ["relogio", "", "espera"], ["copo", "azul", "volta"]], "gatilhos": ["azul", "lavando", "volta"]},
+    {"cena": "dica", "texto": "Como ajudar? Primeiro: ter dois copos iguais.", "pausa": 0.25, "objeto": "copo", "cor": "azul", "numero": "1", "gatilho": "dois", "titulo": "dois iguais"},
+    {"cena": "aviso", "texto": "Segundo: avisar antes. Hoje o azul tá lavando, ele volta na janta.", "pausa": 0.35, "numero": "2", "titulo": "avisar antes", "passos": [["copo", "azul", "lavando"], ["relogio", "", "espera"], ["copo", "azul", "volta"]], "gatilhos": ["azul", "lavando", "volta"]},
     {"cena": "humor", "texto": "Aí o verde até passa. Às vezes.", "pausa": 0.4, "objeto": "copo", "cor": "verde", "palavra": "ÀS VEZES.", "gatilho": "às"},
     {"cena": "final", "texto": "Manda pra quem já procurou um copo azul pela casa inteira.", "pausa": 1.6, "objeto": "copo", "cor": "azul", "chamada": "segue a Lumi"}
   ],
