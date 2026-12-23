@@ -52,10 +52,15 @@ function fundo(tipo,t,seed){const b=BG[tipo]||BG.capa;const g=X.createRadialGrad
   X.fillStyle=rgba(b[2],.75);X.beginPath();X.ellipse(540,1960,1150,560,0,0,7);X.fill();X.fillStyle='rgba(255,255,255,.07)';X.beginPath();X.ellipse(540,1980,1050,480,0,0,7);X.fill();
   for(let i=0;i<14;i++){const x=(rnd(i+seed*7)*1180+t*(8+10*rnd(i+2)))%1180-50,y=200+rnd(i+seed*3+50)*1500+Math.sin(t*.8+i)*14;spark(X,x,y,9+13*rnd(i+8),.22+.2*Math.sin(t*2+i*2),'#fff')}}
 // ---------- legenda pequena, palavra por palavra
-const CH=[];F.forEach(f=>{if(f.cena==='capa')return;let g=[],w=0;const fl=()=>{if(g.length)CH.push({f,g});g=[];w=0};f.palavras.forEach(p=>{const l=tw(p.w+' ',62);if(w+l>1400){fl()}g.push(p);w+=l;if(/[.?!:]$/.test(p.w)||(/,$/.test(p.w)&&w>560))fl()});fl()});
-CH.forEach((c,i)=>{c.a=Math.max(c.g[0].i-.06,F[c.f.n-1]&&c.g[0]===c.f.palavras[0]?c.f.ini+(F[c.f.n-1].cena==='capa'?.2:.02):0);const n=CH[i+1];c.b=n&&n.f===c.f?n.g[0].i-.06:c.f.fim});
-function legenda(t){const c=CH.find(c=>t>=c.a&&t<c.b);if(!c||(c.f.palavra&&nz(c.f.palavra)===nz(c.g.map(p=>p.w).join(''))))return;const sz=62,L=[[]];let w=0;const tot=c.g.reduce((s,p)=>s+tw(p.w+' ',sz),0),lim=tot>860?Math.max(Math.min(tot/2+80,900),520):900;c.g.forEach(p=>{const l=tw(p.w+' ',sz);if(w+l>lim&&L[L.length-1].length){L.push([]);w=0}L[L.length-1].push([p,l]);w+=l});
-  L.forEach((ln,j)=>{let x=540-ln.reduce((s,q)=>s+q[1],0)/2;const y=(L.length>1?300:336)+j*76;ln.forEach(([p,l])=>{const on=t>=p.i-.04,u=pop(t,p.i-.05,2.4,9);txt(p.w,x+(l-tw(' ',sz))/2,y,sz,{fill:on&&t<p.f+.1?Y:'#fff',a:on?1:.42,sc:on?.9+.1*u:.97,lw:.24});x+=l})})}
+const CH=[],CS=64,LM=930; // cada bloco cabe em até 2 linhas equilibradas, sem palavra sozinha
+const larg=g=>tw(g.map(p=>p.w).join(' '),CS);
+const quebra=g=>{if(larg(g)<=LM*.93||g.length<3)return[g];let m=[1e9];for(let i=1;i<g.length;i++){const v=Math.max(larg(g.slice(0,i)),larg(g.slice(i)));if(v<m[0])m=[v,i]}return[g.slice(0,m[1]),g.slice(m[1])]};
+const cabe=g=>quebra(g).every(l=>larg(l)<=LM);
+const divide=g=>{if(cabe(g))return[g];let m=[1e9];for(let i=2;i<g.length-1;i++){const v=Math.abs(larg(g.slice(0,i))-larg(g.slice(i)))-(/,$/.test(g[i-1].w)?200:0);if(v<m[0])m=[v,i]}return[...divide(g.slice(0,m[1])),...divide(g.slice(m[1]))]};
+F.forEach(f=>{if(f.cena==='capa')return;let g=[];f.palavras.forEach((p,i)=>{g.push(p);if(/[.?!:]$/.test(p.w)||i===f.palavras.length-1){divide(g).forEach(x=>CH.push({f,g:x}));g=[]}})});
+CH.forEach((c,i)=>{const ini=F[c.f.n-1]&&c.g[0]===c.f.palavras[0];c.a=ini?c.f.ini+(F[c.f.n-1].cena==='capa'?.2:.12):c.g[0].i-.06;const n=CH[i+1];c.b=n&&n.f===c.f?n.g[0].i-.06:c.f.fim-.1;c.L=quebra(c.g)});
+function legenda(t){const c=CH.find(c=>t>=c.a&&t<c.b);if(!c||(c.f.palavra&&nz(c.f.palavra)===nz(c.g.map(p=>p.w).join(''))))return;const e=tw('a a',CS)-tw('aa',CS);
+  c.L.forEach((ln,j)=>{const ls=ln.map(p=>tw(p.w,CS));let x=540-(ls.reduce((a,b)=>a+b,0)+e*(ln.length-1))/2;const y=(c.L.length>1?298:336)+j*78;ln.forEach((p,i)=>{const on=t>=p.i-.04,u=pop(t,p.i-.05,2.4,9);txt(p.w,x+ls[i]/2,y,CS,{fill:on&&t<p.f+.1?Y:'#fff',a:on?1:.5,sc:on?.9+.1*u:.97,lw:.24});x+=ls[i]+e})})}
 function splash(s,t,a,y=560,sz=132,rot=-.05){const u=pop(t,a,2.2,8);if(t<a)return;const k=Math.min(1,900/tw(s,sz));txt(s,540,y,sz*k,{fill:Y,rot:rot+.015*Math.sin(t*3),sc:u,lw:.26})}
 const badge=(n,x,y,s,t)=>{if(s<=0)return;X.save();X.translate(x,y);X.scale(s,s);X.rotate(-.08+.04*Math.sin(t*3));X.fillStyle='rgba(20,8,60,.25)';X.beginPath();X.arc(0,8,62,0,7);X.fill();X.fillStyle=Y;X.beginPath();X.arc(0,0,62,0,7);X.fill();X.restore();txt(n,x,y+3,78,{fill:INK,stroke:null,sc:s})};
 function cartao(x,y,w,h,{sc=1,rot=0,bg='#fff',r=44}={}){X.save();X.translate(x,y);X.rotate(rot);X.scale(sc,sc);X.fillStyle='rgba(20,8,60,.25)';rr(X,-w/2,-h/2+14,w,h,r);X.fill();X.fillStyle=bg;rr(X,-w/2,-h/2,w,h,r);X.fill();X.restore()}

@@ -7,7 +7,7 @@
   "falas": [
     {"cena": "capa", "texto": "Pra muita criança autista, o copo azul não é um copo. É o copo.", "pausa": 0.35, "objeto": "copo", "cor": "azul"},
     {"cena": "troca", "texto": "Um dia, ele foi pra pia. E veio o verde.", "pausa": 0.35, "sai": ["copo", "azul"], "entra": ["copo", "verde"], "gatilho": "verde"},
-    {"cena": "compara", "texto": "Mesma água. Mesmo tamanho. Só mudou a cor.", "pausa": 0.3, "a": ["copo", "azul"], "b": ["copo", "verde"], "marcas": [["água", "ok"], ["tamanho", "ok"], ["cor", "x"]]},
+    {"cena": "compara", "texto": "Mesma água. Mesmo tamanho. Só mudou a cor.", "pausa": 0.65, "a": ["copo", "azul"], "b": ["copo", "verde"], "marcas": [["água", "ok"], ["tamanho", "ok"], ["cor", "x"]]},
     {"cena": "reacao", "texto": "E o almoço acabou ali.", "pausa": 0.45, "humor": "crise", "palavra": "ACABOU.", "gatilho": "acabou"},
     {"cena": "balao", "texto": "De fora, parece birra.", "pausa": 0.35, "baloes": ["é só um copo!", "que frescura...", "no meu tempo..."]},
     {"cena": "pilha", "texto": "Mas olha o dia inteiro: já teve barulho, já teve etiqueta na camisa, já teve caminho diferente.", "pausa": 0.35, "itens": [["som", "barulho"], ["camiseta", "etiqueta"], ["caminho", "caminho"]]},
