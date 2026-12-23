@@ -1,29 +1,5 @@
-começou 2026-12-22_fofo_a-conta-das-terapias
-voz -17.1 dB; trilha sob a voz -29.3 dB
-2026-12-22_fofo_a-conta-das-terapias 2541 quadros em 127 s
-pronto 2026-12-22_fofo_a-conta-das-terapias (Fofo, 42.35s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_ele-chorou-antes-de-entrar
-voz -17.0 dB; trilha sob a voz -29.3 dB
-2026-12-22_fofo_ele-chorou-antes-de-entrar 2370 quadros em 118 s
-pronto 2026-12-22_fofo_ele-chorou-antes-de-entrar (Fofo, 39.5s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_ele-acertou-e-eu-nao-vi
-voz -17.0 dB; trilha sob a voz -29.3 dB
-2026-12-22_fofo_ele-acertou-e-eu-nao-vi 2530 quadros em 125 s
-pronto 2026-12-22_fofo_ele-acertou-e-eu-nao-vi (Fofo, 42.18s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_acabou-a-tela
-voz -17.0 dB; trilha sob a voz -29.4 dB
-2026-12-22_fofo_acabou-a-tela 2390 quadros em 120 s
-pronto 2026-12-22_fofo_acabou-a-tela (Fofo, 39.84s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_nem-parece-autista
-voz -17.0 dB; trilha sob a voz -29.3 dB
-2026-12-22_fofo_nem-parece-autista 2719 quadros em 135 s
-pronto 2026-12-22_fofo_nem-parece-autista (Fofo, 45.33s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_a-semana-que-eu-nao-lembrei
-voz -17.0 dB; trilha sob a voz -29.4 dB
-2026-12-22_fofo_a-semana-que-eu-nao-lembrei 2361 quadros em 115 s
-pronto 2026-12-22_fofo_a-semana-que-eu-nao-lembrei (Fofo, 39.36s) — aguardando revisão (revisao.jpg)
-começou 2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que
-voz -17.0 dB; trilha sob a voz -29.3 dB
-2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que 2461 quadros em 126 s
-pronto 2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que (Fofo, 41.02s) — aguardando revisão (revisao.jpg)
-prontos: 7
+começou 2026-12-23_fofo_mais-um-almoco-de-nao
+voz -16.9 dB; trilha sob a voz -29.4 dB
+2026-12-23_fofo_mais-um-almoco-de-nao 2343 quadros em 99 s
+pronto 2026-12-23_fofo_mais-um-almoco-de-nao (Fofo, 39.05s) — aguardando revisão (revisao.jpg)
+prontos: 1
