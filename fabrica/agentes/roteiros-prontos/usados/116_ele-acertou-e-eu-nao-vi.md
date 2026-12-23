@@ -59,3 +59,9 @@ Salve para usar depois e mande para outra mãe.
 ```json
 {"print": "telas/estrelas.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["mercado", "certo", "verde"], ["doce", "coracao", "rosa"]], "3": [["esforço", "olho", "verde", "reparar"], ["acertou", "estrela", "amarelo", "ele vê"], ["repetir", "certo", "verde", "quer repetir"]], "5": [["estrelas", "estrela", "amarelo"]], "clima": {"1": "calmo"}}
+```

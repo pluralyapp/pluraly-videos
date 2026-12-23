@@ -21,7 +21,7 @@ def baixo(m, d=.5):
 def pad(ms, d):
     t = tt(d + .5); e = np.minimum(1, t/.5) * np.clip((d + .5 - t)/.6, 0, 1); return lp(sum(np.sin(2*np.pi*hz(m)*t*(1+k) + m) + .4*np.sin(4*np.pi*hz(m)*t*(1-k)) for m in ms for k in (-.0016, .0016)), 1500) * e / len(ms) / 2
 # seções: alegre / tensa (reação e balões) / terna (pilha, destaque, nome) / alegre
-modo = {'reacao': 'x', 'balao': 't', 'pilha': 't', 'destaque': 'e', 'nome': 'e'}
+modo = {'h1': 't', 'h2': 't', 'h3': 'e', 'reacao': 'x', 'balao': 't', 'pilha': 't', 'destaque': 'e', 'nome': 'e'}
 bt = 60 / 104; mus = np.zeros(N + SR * 3); ac = {'a': [(60, 64, 67), (57, 60, 64), (65, 69, 72), (55, 59, 62)], 't': [(57, 60, 64), (53, 57, 60)], 'e': [(65, 69, 72), (60, 64, 67), (62, 65, 69), (55, 59, 62)]}
 def md(t): return next((modo.get(f['cena'], 'a') for f in F if t < f['fim'] - .05), 'a')
 ta = next((hit(f, f.get('gatilho')) for f in F if f['cena'] == 'reacao'), 1e9); tb = next((f['fim'] for f in F if f['cena'] == 'reacao'), -1)
@@ -66,6 +66,12 @@ for i, f in enumerate(F):
     if c == 'aviso':
         for w in f['gatilhos']: add(fx, popx(560), hit(f, w), .3)
     if c == 'humor': add(fx, popx(260), g, .34)
+    if c == 'convite': add(fx, popx(420), hit(f, 'aplicativo') - .2, .3); add(fx, brilho(), hit(f, 'lista'), .16)
+    for x in f.get('itens', []) if c[0] == 'h' and c[1:].isdigit() else []: add(fx, popx(520), x[0], .26)
+    for x in f.get('splash', []): add(fx, tum(), x[0], .5)
+    if c == 'h1' and f.get('clima') in ('crise', 'choro') and len(f['frases']) > 1: add(fx, tum(), f['frases'][1][0], .5)
+    if c in ('h4', 'h5', 'h6'): add(fx, brilho(), f['ini'] + .35, .15)
+    if c == 'h4': add(fx, popx(620), (f['frases'][1] if len(f['frases']) > 1 else f['frases'][0])[0] + .35, .26)
     if c == 'final': add(fx, brilho(), f['fimVoz'] - .25, .18)
 w = wave.open(T + '/voz.wav'); v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768; v = np.pad(v, (0, max(0, N - len(v))))[:N]
 v = hp(v, 90); v *= .16 / np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)); v = np.tanh(v * 1.25) / 1.25

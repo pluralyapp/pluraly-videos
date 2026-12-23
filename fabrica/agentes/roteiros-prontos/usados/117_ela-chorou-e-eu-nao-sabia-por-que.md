@@ -59,3 +59,9 @@ Conta aqui nos comentários.
 ```json
 {"print": "telas/emocoes.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["sandália", "tenis", "rosa"]], "3": [["sente", "triste", "azul", "dizer é difícil"], ["apontar", "mao", "azul", "apontar ajuda"], ["acalma", "coracao", "rosa", "acalma"]], "5": [["bravo", "bravo"], ["respirar", "coracao", "rosa"]], "clima": {"1": "crise"}}
+```

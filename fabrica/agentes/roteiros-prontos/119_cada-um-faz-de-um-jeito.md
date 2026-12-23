@@ -59,3 +59,9 @@ Siga o perfil, dica nova todo dia.
 ```json
 {"print": "telas/familia-convites-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["casa", "casa", "laranja"], ["bronca", "bravo"]], "3": [["todos", "pessoas", "azul", "todos"], ["fácil", "certo", "verde", "do mesmo jeito"], ["caminho", "caminho", "verde", "um caminho só"]], "5": [["combinado", "certo", "verde"], ["tranquila", "coracao", "rosa"]]}
+```

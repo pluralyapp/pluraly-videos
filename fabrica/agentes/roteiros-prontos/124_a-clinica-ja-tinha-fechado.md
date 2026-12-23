@@ -59,3 +59,9 @@ Entre na lista de espera, link na bio.
 ```json
 {"print": "telas/rotina-dia.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["clínica", "mapa", "rosa"], ["dia", "relogio", "laranja"]], "2": [["cabeça", "papel", "azul"]], "3": [["vista", "olho", "azul", "semana à vista"], ["sabe", "ideia", "amarelo", "ele também sabe"], ["lugar", "papel", "verde", "num lugar só"]], "5": [["hora", "relogio", "laranja"], ["respirei", "coracao", "rosa"]], "clima": {"1": "cansaco"}}
+```

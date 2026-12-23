@@ -59,6 +59,9 @@ const lerRoteiro = (arquivo) => {
   const cenarios = [...s.matchAll(/^\d+\.\s*Cen[áa]rio `([a-zç]+)`/gim)].map((m) => m[1].replace('consultório', 'consultorio'));
   const telaJson = (s.match(/## Tela do app \(JSON\)\s*```json\s*([\s\S]*?)```/) || [])[1];
   const textoTela = telaJson ? JSON.parse(telaJson) : {};
+  // desenhos que aparecem em cada passo (motor novo): ## Animação (JSON)
+  const animJson = (s.match(/## Anima[çc][ãa]o \(JSON\)\s*```json\s*([\s\S]*?)```/) || [])[1];
+  const animacao = animJson ? JSON.parse(animJson) : null;
   // telas com o nome da criança: duplas b e d são meninas, usam a versão com "Nina" (a e c são meninos, "João")
   const MENINAS = ['b', 'd'];
   const duplaLetra = (campo('Dupla').match(/^([abcd])\b/) || [])[1];
@@ -85,7 +88,7 @@ const lerRoteiro = (arquivo) => {
     }
   } catch {}
   if (!dupla || !etiqueta || passos.length !== 6) falhar(`roteiro ${path.basename(arquivo)} incompleto (dupla, etiqueta ou 6 passos)`);
-  return { arquivo, texto: s, tema, dupla, etiqueta, tela, noite, hora, minuto, passos, cenarios, textoTela, legenda, fatos, cenasMd, soMae, cordao };
+  return { arquivo, texto: s, tema, dupla, etiqueta, tela, noite, hora, minuto, passos, cenarios, textoTela, legenda, fatos, cenasMd, soMae, cordao, animacao };
 };
 
 const proximoRoteiro = () => {
@@ -376,15 +379,20 @@ const fabricarFofo = async (r, tempos, pasta) => {
     telaPrints: prints, telaCartao: r.textoTela.printCartao || r.textoTela.print || prints[Math.floor(prints.length / 2)],
     cenas: tc.map((c) => ({ inicio: c.inicio, fim: c.fim })),
     palavras: palavras.map((p) => ({ texto: p.texto, inicio: p.inicio, fim: p.fim })),
-    duracao, audio: path.join(pasta, 'audio', 'narracao.wav'), cordao: r.cordao, noite: r.noite,
+    duracao, audio: path.join(pasta, 'audio', 'narracao.wav'), cordao: r.cordao, noite: r.noite, animacao: r.animacao,
   };
   const propsPath = path.join(pasta, 'props_fofo.json');
   fs.writeFileSync(propsPath, JSON.stringify(props, null, 2));
   if (SEM_RENDER) { avisar(`${path.basename(pasta)} (Fofo) preparado sem render (${duracao}s)`); return; }
-  execFileSync(process.execPath, [path.join(fofoDir, 'render_fofo.js'), pasta], {
-    cwd: fofoDir, stdio: 'inherit',
-    env: { ...process.env, FOFO_PROPS: propsPath, MOTOR_PUBLIC: path.join(motor, 'public') },
-  });
+  // 22/12: a história é desenhada pelo motor da Lumi (fabrica/lumi/historia.py). Se falhar, usa o desenho antigo.
+  let novo = false;
+  try { execFileSync('python3', [path.join(agentes, '..', 'lumi', 'historia.py'), propsPath, pasta], { stdio: 'inherit' }); novo = fs.existsSync(path.join(pasta, 'final.mp4')); } catch (e) { console.log('motor novo falhou:', e?.message); }
+  if (!novo) {
+    execFileSync(process.execPath, [path.join(fofoDir, 'render_fofo.js'), pasta], {
+      cwd: fofoDir, stdio: 'inherit',
+      env: { ...process.env, FOFO_PROPS: propsPath, MOTOR_PUBLIC: path.join(motor, 'public') },
+    });
+  }
   fs.writeFileSync(path.join(pasta, 'status.md'), `vídeo FOFO renderizado pela fábrica em ${agoraTxt()}, ${duracao}s. Aguardando revisão: Revisor olha revisao.jpg (e o final.mp4 se precisar).\nNÃO publicar antes de "vídeo final aprovado pelo revisor".\n`);
   avisar(`pronto ${path.basename(pasta)} (Fofo, ${duracao}s) — aguardando revisão (revisao.jpg)`);
 };

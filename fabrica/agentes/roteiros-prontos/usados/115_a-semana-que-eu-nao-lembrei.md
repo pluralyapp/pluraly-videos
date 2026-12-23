@@ -59,3 +59,9 @@ Siga o perfil, dica nova todo dia.
 ```json
 {"print": "telas/relatorio-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["pergunta", "balaozinho", "lilas"]], "2": [["tempo", "relogio", "laranja"]], "3": [["anotar", "lapis", "amarelo", "anotar na hora"], ["papel", "papel", "amarelo", "na geladeira"], ["detalhes", "lupa", "azul", "os detalhes"]], "5": [["semana", "papel", "verde"]], "clima": {"1": "cansaco"}}
+```

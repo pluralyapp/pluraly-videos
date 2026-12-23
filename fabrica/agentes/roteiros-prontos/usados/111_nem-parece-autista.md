@@ -60,3 +60,9 @@ Salve para usar depois e mande para outra mãe.
 ```json
 {"print": "telas/lumi-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["fila", "fila"], ["nem", "balaozinho", "lilas"]], "2": [["explicar", "balaozinho", "azul"]], "3": [["cara", "certo", "verde", "sem cara"], ["diferente", "pessoas", "azul", "cada uma é única"], ["fora", "olho", "azul", "nem tudo se vê"]], "5": [["dúvidas", "ideia", "amarelo"], ["calma", "coracao", "rosa"]]}
+```

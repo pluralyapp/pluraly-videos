@@ -59,3 +59,9 @@ Salve para usar depois e mande para outra mãe.
 ```json
 {"print": "telas/profissionais-mae-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["roupa", "camiseta", "rosa"], ["mochila", "lapis", "amarelo"], ["agenda", "papel", "azul"]], "2": [["todos", "pessoas"], ["perguntar", "balaozinho", "lilas"]], "3": [["conversar", "balaozinho", "lilas", "conversar"], ["frescura", "coracao", "rosa", "não é frescura"], ["calma", "certo", "verde", "mais calma"]], "5": [["horário", "relogio", "laranja"], ["culpa", "coracao", "rosa"]], "semCrianca": [1, 2], "clima": {"1": "cansaco"}}
+```

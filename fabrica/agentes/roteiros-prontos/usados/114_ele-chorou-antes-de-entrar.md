@@ -59,3 +59,9 @@ Entre na lista de espera, link na bio.
 ```json
 {"print": "telas/historia-dentista.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["dentista", "dente"]], "2": [["olhando", "olho", "azul"]], "3": [["história", "papel", "rosa", "contar antes"], ["passo", "caminho", "verde", "cada passo"], ["repetir", "certo", "verde", "repetir"]], "5": [["mão", "mao"]], "clima": {"1": "choro"}}
+```

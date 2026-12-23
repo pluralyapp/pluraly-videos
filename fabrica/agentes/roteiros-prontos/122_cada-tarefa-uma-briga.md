@@ -59,3 +59,9 @@ E aí, já tentou isso? Conta aqui nos comentários.
 ```json
 {"print": "telas/crianca-rotina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["meia", "relogio", "laranja"], ["camisa", "camiseta", "azul"], ["tênis", "tenis", "verde"]], "3": [["pequena", "certo", "verde", "uma tarefa"], ["caminho", "caminho", "verde", "ver o caminho"], ["esforço", "estrela", "amarelo", "o esforço"]], "5": [["estrela", "estrela", "amarelo"]], "clima": {"1": "recusa"}}
+```

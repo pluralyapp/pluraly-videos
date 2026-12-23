@@ -16,7 +16,7 @@ jobs:
         with: { node-version: 22 }
       - name: Dependências
         run: |
-          pip install edge-tts
+          pip install -q edge-tts numpy scipy playwright
           sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg fonts-noto-color-emoji >/dev/null
           (cd fabrica/agentes/motor && npm ci)
           (cd fabrica/agentes/personagens/fofo2d && npm ci)

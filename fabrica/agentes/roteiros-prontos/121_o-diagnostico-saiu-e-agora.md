@@ -59,3 +59,9 @@ Entre na lista de espera, link na bio.
 ```json
 {"print": "telas/perto-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["diagnóstico", "papel", "azul"]], "2": [["onde", "mapa", "rosa"]], "3": [["entendida", "coracao", "rosa", "é entendida"], ["história", "papel", "azul", "sem repetir"], ["tempo", "relogio", "laranja", "menos tempo"]], "5": [["lista", "papel", "verde"], ["passo", "certo", "verde"]], "clima": {"1": "cansaco"}}
+```

@@ -59,3 +59,9 @@ Salve para usar depois e mande para outra mãe.
 ```json
 {"print": "telas/para-voce.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["noite", "lua", "amarelo"], ["porta", "casa", "laranja"]], "2": [["mundo", "pessoas"], ["esqueci", "coracao", "cinza"]], "3": [["respira", "coracao", "rosa", "respirar"], ["minuto", "relogio", "laranja", "um minuto meu"], ["contam", "certo", "verde", "já conta"]], "5": [["porta", "casa", "laranja"], ["inteira", "coracao", "rosa"]], "semCrianca": [1, 2], "clima": {"1": "cansaco"}}
+```

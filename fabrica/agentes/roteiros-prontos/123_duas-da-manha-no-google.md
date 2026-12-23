@@ -59,3 +59,9 @@ Siga o perfil, dica nova todo dia.
 ```json
 {"print": "telas/aprender-menina.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["manhã", "lua", "amarelo"], ["site", "lupa", "azul"]], "2": [["perdida", "caminho", "verde"]], "3": [["minuto", "relogio", "laranja", "um minuto"], ["científica", "papel", "azul", "com base"], ["amanhã", "ideia", "amarelo", "sei o que fazer"]], "5": [["entendi", "ideia", "amarelo"], ["dormir", "cama", "azul"]], "semCrianca": [1, 2], "clima": {"1": "cansaco"}}
+```

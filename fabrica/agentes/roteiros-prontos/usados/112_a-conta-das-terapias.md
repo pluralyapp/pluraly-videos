@@ -60,3 +60,9 @@ Siga o perfil, dica nova todo dia.
 ```json
 {"print": "telas/direito-bpc.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["Fono", "balaozinho", "azul"], ["conta", "moeda"]], "2": [["conta", "moeda"]], "3": [["direitos", "papel", "azul", "tem direitos"], ["começar", "caminho", "verde", "por onde ir"], ["tempo", "relogio", "laranja", "economiza tempo"]], "5": [["lista", "papel", "verde"]]}
+```

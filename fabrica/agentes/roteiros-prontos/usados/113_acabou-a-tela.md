@@ -60,3 +60,9 @@ Entre na lista de espera, link na bio.
 ```json
 {"rotulo":"Tablet · faltam 5 min","tempo":"05:00","prints":["telas/timer-princesa-0.png","telas/timer-princesa-1.png","telas/timer-princesa-2.png","telas/timer-princesa-3.png","telas/timer-princesa-4.png","telas/timer-princesa-5.png"],"printCartao":"telas/timer-princesa-2.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["tablet", "tablet", "azul"]], "2": [["vilã", "triste"], ["tela", "tablet", "azul"]], "3": [["repente", "bravo", "azul", "de repente"], ["tempo", "relogio", "laranja", "ver o tempo"], ["avisada", "som", "laranja", "aviso antes"]], "5": [["relógio", "relogio", "laranja"], ["desliga", "certo", "verde"]], "clima": {"1": "crise"}}
+```

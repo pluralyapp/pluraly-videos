@@ -59,3 +59,9 @@ Entre na lista de espera, link na bio.
 ```json
 {"print": "telas/escada.png"}
 ```
+
+## Animação (JSON)
+
+```json
+{"1": [["almoço", "prato", "verde"]], "2": [["mesa", "prato", "verde"]], "3": [["ver", "olho", "verde", "ver"], ["cheirar", "nariz", "verde", "cheirar"], ["tocar", "mao", "azul", "tocar"], ["provar", "prato", "verde", "provar"]], "5": [["brócolis", "prato", "verde"], ["degrau", "estrela", "amarelo"]], "clima": {"1": "recusa"}}
+```
