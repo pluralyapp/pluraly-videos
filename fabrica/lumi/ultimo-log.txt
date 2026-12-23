@@ -1,5 +1,10 @@
-002_cinco-minutos duração 48.83
-003_escola-otimo duração 46.06
-004_nao-olhou duração 46.22
-005_banana duração 47.7
-006_etiqueta duração 46.83
+voz -17.0 dB; trilha sob a voz -29.2 dB
+
+Enter command: <target>|all <time>|-1 <command>[ <argument>]
+
+Parse error, at least 3 arguments were expected, only 1 given in string 'ola-otimo.json'
+002_cinco-minutos 2929 quadros em 160 s
+voz -17.0 dB; trilha sob a voz -29.4 dB
+004_nao-olhou 2773 quadros em 136 s
+voz -17.0 dB; trilha sob a voz -29.2 dB
+006_etiqueta 2809 quadros em 142 s
