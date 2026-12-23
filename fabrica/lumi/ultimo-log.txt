@@ -1,5 +1,2 @@
-voz -17.1 dB; trilha sob a voz -29.2 dB
-003_escola-otimo 2763 quadros em 111 s
-005_banana duração 48.06
 voz -17.0 dB; trilha sob a voz -29.3 dB
-005_banana 2883 quadros em 114 s
+005_banana 2883 quadros em 142 s
