@@ -72,7 +72,7 @@ v = hp(v, 90); v *= .16 / np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)); v = np.tanh
 env = np.abs(v); env = np.convolve(env, np.ones(SR // 12) / (SR // 12), 'same'); duck = 1 - .5 * np.clip(env / .06, 0, 1); duck = np.convolve(duck, np.ones(SR // 6) / (SR // 6), 'same')
 mus *= .11 / np.sqrt(np.mean(mus ** 2)); x = v + mus * duck * .55 + fx * .5; fo = np.ones(N); z = int(.7 * SR); fo[-z:] = np.linspace(1, 0, z); x *= fo; x = np.tanh(x)
 with wave.open(T + '/pre.wav', 'wb') as o: o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR); o.writeframes((np.clip(x, -1, 1) * 32000).astype(np.int16).tobytes())
-r = subprocess.run(['ffmpeg', '-hide_banner', '-i', T + '/pre.wav', '-af', 'loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):])
+r = subprocess.run(['ffmpeg', '-hide_banner', '-i', T + '/pre.wav', '-af', 'loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', T + '/pre.wav', '-af', f"loudnorm=I=-14:TP=-1.2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", '-ar', '48000', '-ac', '2', T + '/mix.wav'], check=True)
 import os; os.remove(T + '/pre.wav'); rm = lambda a: 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9); q = env > .02
 print('voz', round(rm(v[q]), 1), 'dB; trilha sob a voz', round(rm((mus * duck * .55)[q]), 1), 'dB')

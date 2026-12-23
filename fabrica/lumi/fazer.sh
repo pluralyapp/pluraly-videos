@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 while read -r oque ep; do
-  [ -z "$ep" ] && continue
+  [ -z "$ep" ] && continue; [ "$oque" = "#" ] && continue
   id="${ep%.json}"; T="trabalho/$id"; mkdir -p "$T"
   [ -f "$T/voz.wav" ] || python3 voz.py "episodios/$ep" "$T"
   [ "$oque" = "voz" ] && { rm -f "$T"/*.mp3; continue; }
