@@ -1,10 +1,2 @@
-Traceback (most recent call last):
-  File "/home/runner/work/pluraly-videos/pluraly-videos/fabrica/lumi/som.py", line 75, in <module>
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', T + '/pre.wav', '-af', 'loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):])
-                                                                                                                                                                                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
-    return _default_decoder.decode(s)
-           ~~~~~~~~~~~~~~~~~~~~~~~^^^
-  File "/usr/lib/python3.14/json/decoder.py", line 348, in decode
-    raise JSONDecodeError("Extra data", s, end)
-json.decoder.JSONDecodeError: Extra data: line 13 column 1 (char 263)
+voz -17.1 dB; trilha sob a voz -29.3 dB
+001_copo-azul 2707 quadros em 106 s
