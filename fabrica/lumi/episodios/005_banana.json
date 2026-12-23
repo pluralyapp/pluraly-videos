@@ -80,15 +80,15 @@
   {
    "cena": "dez",
    "texto": "Num estudo, mais de sete em cada dez crianças autistas recusavam comida pela textura.",
-   "n": 7,
-   "palavra": "7 EM CADA 10",
+   "quantos": 7,
+   "palavra": "MAIS DE 7 EM 10",
    "gatilho": "sete",
    "fonte": "Hubbard e cols., 2014 · relato dos pais",
    "pausa": 0.38
   },
   {
    "cena": "nome",
-   "texto": "Isso tem nome: seletividade alimentar. O corpo sente a comida mais forte.",
+   "texto": "Isso tem nome: seletividade alimentar. O corpo pode sentir a comida mais forte.",
    "titulo": [
     "SELETIVIDADE",
     "ALIMENTAR"
@@ -132,7 +132,8 @@
    "pega": "cheirou",
    "palavra": "VALEU!",
    "gatilho": "valeu",
-   "pausa": 0.38
+   "pausa": 0.38,
+   "gosta": true
   },
   {
    "cena": "final",

@@ -1,6 +1,6 @@
-# voz ep. 002-006
-voz 002_cinco-minutos.json
-voz 003_escola-otimo.json
-voz 004_nao-olhou.json
-voz 005_banana.json
-voz 006_etiqueta.json
+# video ep. 002-006
+video 002_cinco-minutos.json
+video 003_escola-otimo.json
+video 004_nao-olhou.json
+video 005_banana.json
+video 006_etiqueta.json
