@@ -51,18 +51,31 @@
    "pausa": 0.38
   },
   {
-   "cena": "troca",
-   "texto": "O caminho de sempre sumiu. Veio um caminho que ela não conhece.",
-   "sai": [
+   "cena": "compara",
+   "texto": "Mesma escola. Mesmo tempo. Só mudou o caminho.",
+   "pausa": 0.65,
+   "a": [
     "caminho",
     "verde"
    ],
-   "entra": [
+   "b": [
     "caminho",
     "vermelho"
    ],
-   "gatilho": "conhece",
-   "pausa": 0.38
+   "marcas": [
+    [
+     "escola",
+     "ok"
+    ],
+    [
+     "tempo",
+     "ok"
+    ],
+    [
+     "caminho",
+     "x"
+    ]
+   ]
   },
   {
    "cena": "destaque",
