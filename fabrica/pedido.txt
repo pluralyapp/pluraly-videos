@@ -1,2 +1,6 @@
-# 23/12: história do dia (14h)
-historia 118_mais-um-almoco-de-nao.md
+# 27/12: historias da semana (14h)
+historia 119_cada-um-faz-de-um-jeito.md
+historia 120_cinco-minutos-no-carro.md
+historia 121_o-diagnostico-saiu-e-agora.md
+historia 122_cada-tarefa-uma-briga.md
+historia 123_duas-da-manha-no-google.md
