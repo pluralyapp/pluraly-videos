@@ -1,0 +1,125 @@
+{
+ "id": "014_visita-sem-avisar",
+ "etiqueta": "VISITA",
+ "capa": [
+  "A VISITA CHEGOU",
+  "SEM AVISAR.",
+  "*É SUSTO.*"
+ ],
+ "capaSub": "liga antes ou aparece?",
+ "crianca": "lia",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "A visita chegou sem avisar. Pra muita criança autista, isso é um susto.",
+   "objeto": "casa",
+   "cor": "laranja",
+   "destaque": "susto",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar a Lia.",
+   "nome": "a Lia",
+   "gatilho": "lia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Domingo à tarde, a tia chegou de surpresa. E a Lia se escondeu no quarto.",
+   "palavra": "SUMIU!",
+   "gatilho": "escondeu",
+   "objeto": [
+    "casa",
+    "laranja"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece mal-educada.",
+   "baloes": [
+    "nem disse oi",
+    "que feio",
+    "vem cumprimentar"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Na cabeça dela, a tarde tinha um plano. E o plano não tinha tia.",
+   "objeto": "relogio",
+   "cor": "azul",
+   "palavra": "SEM PLANO.",
+   "gatilho": "plano",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: imprevisto. Saber o que vem antes pode acalmar.",
+   "titulo": [
+    "IMPREVISTO"
+   ],
+   "gatilho": "imprevisto",
+   "nota": "saber antes acalma",
+   "gatilhoNota": "antes",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: avisar quem vem. Hoje a tia vem às quatro.",
+   "numero": "1",
+   "titulo": "avisar quem vem",
+   "gatilho": "avisar",
+   "objeto": "relogio",
+   "cor": "azul",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Segundo: ter um lugar só dela. O quarto é dela, e ela pode ir lá.",
+   "numero": "2",
+   "titulo": "um lugar só dela",
+   "gatilho": "lugar",
+   "objeto": "cabana",
+   "cor": "lilas",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E se a tia trouxer o biscoito favorito, a porta abre.",
+   "objeto": "lanche",
+   "cor": "laranja",
+   "pega": "lanche",
+   "palavra": "BISCOITO!",
+   "gatilho": "biscoito",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já pediu pra família: liga antes.",
+   "objeto": "casa",
+   "cor": "laranja",
+   "pausa": 0.75,
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "A visita chegou sem avisar. Pra muita criança autista, é um susto. 🏠\nSaber quem vem e a que horas pode acalmar. Avisar antes e deixar um lugar só dela podem ajudar.\nSua família liga antes de aparecer? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Visita sem avisar e autismo: por que é susto #shorts",
+ "base": "Sem número nesta rodada. Tema qualitativo: previsibilidade e rotina (DSM-5-TR). A página do CDC não abriu na busca de 27/12/2026; sem número.",
+ "tela": "lumi-menina"
+}

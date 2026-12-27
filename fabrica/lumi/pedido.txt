@@ -1,2 +1,8 @@
-# 23/12: Lumi explica do dia (18h)
-video 007_secador.json
+# 27/12: Lumi explica da semana (18h)
+video 008_balancar-maos.json
+video 009_como-foi-o-dia.json
+video 010_o-caminho-mudou.json
+video 011_corte-de-cabelo.json
+video 012_hora-de-dormir.json
+video 013_festa-de-aniversario.json
+video 014_visita-sem-avisar.json

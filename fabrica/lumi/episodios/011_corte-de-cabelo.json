@@ -1,0 +1,156 @@
+{
+ "id": "011_corte-de-cabelo",
+ "etiqueta": "CABELO",
+ "capa": [
+  "UM CORTE",
+  "DE CABELO.",
+  "*PARECE OBRA.*"
+ ],
+ "capaSub": "quanto tempo faz que adiou?",
+ "crianca": "bia",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Um corte de cabelo leva dez minutos. Pra muita criança autista, parece uma obra.",
+   "objeto": "tesoura",
+   "cor": "vermelho",
+   "destaque": "obra",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar a Bia.",
+   "nome": "a Bia",
+   "gatilho": "bia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "No salão, a tesoura chegou perto da orelha. E a Bia pulou da cadeira.",
+   "palavra": "PULOU!",
+   "gatilho": "pulou",
+   "objeto": [
+    "tesoura",
+    "vermelho"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece medo bobo.",
+   "baloes": [
+    "é só uma tesoura",
+    "vai ficar lindo",
+    "fica parada!"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "lupa",
+   "texto": "Mas chega perto. A tesoura faz barulho, o cabelo pinica o pescoço, a mão chega por trás.",
+   "cor": "rosa",
+   "pontos": [
+    [
+     "tesoura",
+     "barulho"
+    ],
+    [
+     "cabelo",
+     "pinica"
+    ],
+    [
+     "mão",
+     "por trás"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: hipersensibilidade sensorial. Som e toque podem chegar mais fortes.",
+   "titulo": [
+    "HIPERSENSIBILIDADE",
+    "SENSORIAL"
+   ],
+   "gatilho": "hipersensibilidade",
+   "nota": "som e toque mais fortes",
+   "gatilhoNota": "fortes",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: mostrar tudo antes. A tesoura, a capa, o espelho.",
+   "numero": "1",
+   "titulo": "mostrar antes",
+   "gatilho": "mostrar",
+   "objeto": "tesoura",
+   "cor": "azul",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: combinar um sinal. Sinal dado, a tesoura pausa. Depois, volta.",
+   "numero": "2",
+   "titulo": "um sinal",
+   "passos": [
+    [
+     "certo",
+     "verde",
+     "sinal"
+    ],
+    [
+     "tesoura",
+     "vermelho",
+     "tesoura"
+    ],
+    [
+     "relogio",
+     "",
+     "pausa"
+    ]
+   ],
+   "gatilhos": [
+    "sinal",
+    "tesoura",
+    "pausa"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E de prêmio, lanche. Corte bom termina em lanche.",
+   "objeto": "lanche",
+   "cor": "laranja",
+   "pega": "lanche",
+   "palavra": "COM LANCHE!",
+   "gatilho": "lanche",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem adia o corte de cabelo há meses.",
+   "objeto": "tesoura",
+   "cor": "vermelho",
+   "pausa": 0.75,
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "Um corte de dez minutos. Pra ela, parece uma obra. ✂️\nSom de tesoura e toque no pescoço podem chegar muito mais fortes pra criança autista. Mostrar tudo antes e combinar um sinal de pausa podem deixar o momento mais leve.\nComo é o corte de cabelo na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Corte de cabelo e autismo: por que parece obra #shorts",
+ "base": "Sem número nesta rodada. Tema qualitativo: hipersensibilidade sensorial (critério B4 do DSM-5-TR; Mikkelsen et al., 2016, PMC5481487, já usada no episódio 006). Sem número.",
+ "tela": "lumi-menina"
+}

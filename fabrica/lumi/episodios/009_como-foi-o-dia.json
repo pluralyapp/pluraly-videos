@@ -1,0 +1,145 @@
+{
+ "id": "009_como-foi-o-dia",
+ "etiqueta": "CONVERSA",
+ "capa": [
+  "COMO FOI O DIA?",
+  "NÃO É PERGUNTA.",
+  "*É MUITA COISA.*"
+ ],
+ "capaSub": "qual pergunta funciona aí?",
+ "crianca": "lia",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Como foi o dia? Pra muita criança autista, essa pergunta é grande demais.",
+   "objeto": "ideia",
+   "cor": "lilas",
+   "destaque": "grande demais",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar a Lia.",
+   "nome": "a Lia",
+   "gatilho": "lia",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "No carro, a mãe perguntou: como foi seu dia? E a Lia ficou quieta.",
+   "palavra": "SILÊNCIO.",
+   "gatilho": "quieta",
+   "objeto": [
+    "carro",
+    "azul"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece desinteresse.",
+   "baloes": [
+    "ela nunca conta",
+    "não responde",
+    "cadê o oi?"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "destaque",
+   "texto": "Dia é muita coisa. Por onde ela começa?",
+   "objeto": "caminho",
+   "cor": "lilas",
+   "palavra": "POR ONDE?",
+   "gatilho": "começa",
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: pergunta aberta. Uma pergunta pequena e direta costuma ser mais fácil.",
+   "titulo": [
+    "PERGUNTA",
+    "ABERTA"
+   ],
+   "gatilho": "aberta",
+   "nota": "pequena e direta é mais fácil",
+   "gatilhoNota": "direta",
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Como ajudar? Primeiro: uma pergunta só, bem pequena. Qual foi a parte boa?",
+   "numero": "1",
+   "titulo": "uma pergunta só",
+   "gatilho": "pergunta",
+   "objeto": "ideia",
+   "cor": "amarelo",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Segundo: esperar. Dez segundos de silêncio, e a resposta pode vir.",
+   "numero": "2",
+   "titulo": "esperar",
+   "passos": [
+    [
+     "relogio",
+     "",
+     "espera"
+    ],
+    [
+     "lua",
+     "amarelo",
+     "silêncio"
+    ],
+    [
+     "certo",
+     "verde",
+     "resposta"
+    ]
+   ],
+   "gatilhos": [
+    "esperar",
+    "silêncio",
+    "resposta"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E se vier só um bom, já foi uma resposta.",
+   "objeto": "certo",
+   "cor": "verde",
+   "pega": "certo",
+   "palavra": "BOM. VALEU!",
+   "gatilho": "bom",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem pergunta como foi o dia todo dia.",
+   "objeto": "ideia",
+   "cor": "lilas",
+   "pausa": 0.75,
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "Como foi o dia? Pra muita criança autista, a pergunta é grande demais. 🚗\nA National Autistic Society orienta perguntas claras e diretas, uma de cada vez, e dar pelo menos 10 segundos de espera sem completar a frase.\nQual pergunta funciona na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Como foi o dia? A pergunta que trava criança autista #shorts",
+ "base": "National Autistic Society, Tips for effective communication with autistic pupils (2022): evitar perguntas abertas como 'how was your day', uma pergunta de cada vez, dar ao menos 10 segundos. Conferido na leitura de 27/12/2026.",
+ "tela": "lumi-menina"
+}

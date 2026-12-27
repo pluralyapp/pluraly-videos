@@ -1,0 +1,155 @@
+{
+ "id": "012_hora-de-dormir",
+ "etiqueta": "SONO",
+ "capa": [
+  "DEITOU NA CAMA.",
+  "A CABEÇA NÃO.",
+  "*FICOU LIGADA.*"
+ ],
+ "capaSub": "sua noite é assim?",
+ "crianca": "caio",
+ "voz": {
+  "nome": "pt-BR-FranciscaNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz"
+ },
+ "falas": [
+  {
+   "cena": "capa",
+   "texto": "Deitou na cama, mas a cabeça não deitou. Pra muita criança autista, dormir é difícil.",
+   "objeto": "lua",
+   "cor": "lilas",
+   "destaque": "cabeça",
+   "pausa": 0.38
+  },
+  {
+   "cena": "intro",
+   "texto": "Eu sou a Lumi, especialista em entender criança autista. Hoje vim ajudar o Caio.",
+   "nome": "o Caio",
+   "gatilho": "caio",
+   "pausa": 0.38
+  },
+  {
+   "cena": "reacao",
+   "texto": "Dez da noite, luz apagada. E o Caio levantou de novo.",
+   "palavra": "DE NOVO!",
+   "gatilho": "levantou",
+   "objeto": [
+    "lua",
+    "lilas"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "balao",
+   "texto": "De fora, parece enrolação.",
+   "baloes": [
+    "só mais água",
+    "vai dormir!",
+    "já é tarde"
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "bateria",
+   "texto": "Mas olha o dia dele: barulho, escola, gente. Cansou, e o corpo não desligou.",
+   "itens": [
+    [
+     "som",
+     "barulho"
+    ],
+    [
+     "casa",
+     "escola"
+    ],
+    [
+     "fila",
+     "gente"
+    ]
+   ],
+   "pausa": 0.38
+  },
+  {
+   "cena": "nome",
+   "texto": "Isso tem nome: dificuldade pra dormir. É comum entre crianças autistas.",
+   "titulo": [
+    "DIFICULDADE",
+    "PRA DORMIR"
+   ],
+   "gatilho": "dificuldade",
+   "nota": "é comum",
+   "gatilhoNota": "comum",
+   "pausa": 0.38
+  },
+  {
+   "cena": "aviso",
+   "texto": "Como ajudar? Primeiro: a mesma ordem toda noite. Pijama, livro, luz apagada.",
+   "numero": "1",
+   "titulo": "a mesma ordem",
+   "passos": [
+    [
+     "camiseta",
+     "azul",
+     "pijama"
+    ],
+    [
+     "lapis",
+     "amarelo",
+     "livro"
+    ],
+    [
+     "lua",
+     "lilas",
+     "luz"
+    ]
+   ],
+   "gatilhos": [
+    "pijama",
+    "livro",
+    "luz"
+   ],
+   "normal": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "dica",
+   "texto": "Segundo: deixar o quarto calmo. Pouca luz e pouco som.",
+   "numero": "2",
+   "titulo": "quarto calmo",
+   "gatilho": "quarto",
+   "objeto": "lua",
+   "cor": "lilas",
+   "um": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "humor",
+   "texto": "E se ele pedir o mesmo livro de novo, é o livro.",
+   "objeto": "urso",
+   "cor": "laranja",
+   "pega": "urso",
+   "palavra": "O MESMO.",
+   "gatilho": "mesmo",
+   "gosta": true,
+   "fica": true,
+   "pausa": 0.38
+  },
+  {
+   "cena": "final",
+   "texto": "Manda pra quem já levantou cinco vezes na mesma noite.",
+   "objeto": "lua",
+   "cor": "lilas",
+   "pausa": 0.75,
+   "chamada": "segue a Lumi"
+  },
+  {
+   "cena": "convite",
+   "texto": "Te ajudei agora? Eu consigo te ajudar ainda mais no aplicativo. A lista de espera tá no link do perfil.",
+   "pausa": 1.3
+  }
+ ],
+ "legenda": "Deitou, mas a cabeça não deitou. 🌙\nPra muita criança autista, dormir é difícil. Uma ordem igual toda noite e um quarto calmo podem ajudar. Se o sono preocupa, converse com o pediatra.\nQuantas vezes ele levanta na sua casa? Conta aqui.\n#autismo #maternidadeatipica #autismoinfantil #maeatipica",
+ "tituloYoutube": "Criança autista e a hora de dormir #shorts",
+ "base": "Sem número nesta rodada. Tema qualitativo: dificuldades de sono são comuns no autismo (meta-análise de Elrod e Hood, 2015, PubMed 25741949; página bloqueada por captcha na busca de 27/12/2026, então nenhum número foi usado).",
+ "tela": "lumi"
+}
