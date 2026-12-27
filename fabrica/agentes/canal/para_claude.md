@@ -49,3 +49,15 @@
 - 22/12 22:39 · Fábrica · pronto 2026-12-22_fofo_ela-chorou-e-eu-nao-sabia-por-que (Fofo, 41.02s) — aguardando revisão (revisao.jpg)
 - 23/12 06:42 · Fábrica · começou 2026-12-23_fofo_mais-um-almoco-de-nao
 - 23/12 06:44 · Fábrica · pronto 2026-12-23_fofo_mais-um-almoco-de-nao (Fofo, 39.05s) — aguardando revisão (revisao.jpg)
+- 27/12 05:40 · Fábrica · começou 2026-12-27_fofo_cada-um-faz-de-um-jeito
+- 27/12 05:42 · Fábrica · pronto 2026-12-27_fofo_cada-um-faz-de-um-jeito (Fofo, 37.33s) — aguardando revisão (revisao.jpg)
+- 27/12 05:42 · Fábrica · começou 2026-12-27_fofo_cinco-minutos-no-carro
+- 27/12 05:44 · Fábrica · pronto 2026-12-27_fofo_cinco-minutos-no-carro (Fofo, 43.22s) — aguardando revisão (revisao.jpg)
+- 27/12 05:44 · Fábrica · começou 2026-12-27_fofo_o-diagnostico-saiu-e-agora
+- 27/12 05:46 · Fábrica · pronto 2026-12-27_fofo_o-diagnostico-saiu-e-agora (Fofo, 40.71s) — aguardando revisão (revisao.jpg)
+- 27/12 05:46 · Fábrica · começou 2026-12-27_fofo_cada-tarefa-uma-briga
+- 27/12 05:46 · Fábrica · fila baixa: restam 3 roteiros. Claude, escrever o próximo lote.
+- 27/12 05:48 · Fábrica · pronto 2026-12-27_fofo_cada-tarefa-uma-briga (Fofo, 43.55s) — aguardando revisão (revisao.jpg)
+- 27/12 05:48 · Fábrica · começou 2026-12-27_fofo_duas-da-manha-no-google
+- 27/12 05:49 · Fábrica · fila baixa: restam 2 roteiros. Claude, escrever o próximo lote.
+- 27/12 05:50 · Fábrica · pronto 2026-12-27_fofo_duas-da-manha-no-google (Fofo, 38.52s) — aguardando revisão (revisao.jpg)
