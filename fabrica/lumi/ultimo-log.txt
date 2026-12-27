@@ -1,3 +1,21 @@
-007_secador duração 56.36
+008_balancar-maos duração 51.66
+voz -17.0 dB; trilha sob a voz -29.3 dB
+008_balancar-maos 3099 quadros em 118 s
+009_como-foi-o-dia duração 51.94
+voz -17.0 dB; trilha sob a voz -29.3 dB
+009_como-foi-o-dia 3116 quadros em 109 s
+010_o-caminho-mudou duração 54.09
+voz -17.0 dB; trilha sob a voz -29.2 dB
+010_o-caminho-mudou 3245 quadros em 112 s
+011_corte-de-cabelo duração 56.56
+voz -17.0 dB; trilha sob a voz -29.2 dB
+011_corte-de-cabelo 3393 quadros em 114 s
+012_hora-de-dormir duração 54.19
+voz -17.0 dB; trilha sob a voz -29.3 dB
+012_hora-de-dormir 3251 quadros em 110 s
+013_festa-de-aniversario duração 54.02
+voz -17.1 dB; trilha sob a voz -29.3 dB
+013_festa-de-aniversario 3241 quadros em 109 s
+014_visita-sem-avisar duração 52.29
 voz -17.0 dB; trilha sob a voz -29.4 dB
-007_secador 3381 quadros em 126 s
+014_visita-sem-avisar 3137 quadros em 107 s
