@@ -1,5 +1,23 @@
-começou 2026-12-23_fofo_mais-um-almoco-de-nao
+começou 2026-12-27_fofo_cada-um-faz-de-um-jeito
 voz -16.9 dB; trilha sob a voz -29.4 dB
-2026-12-23_fofo_mais-um-almoco-de-nao 2343 quadros em 99 s
-pronto 2026-12-23_fofo_mais-um-almoco-de-nao (Fofo, 39.05s) — aguardando revisão (revisao.jpg)
-prontos: 1
+2026-12-27_fofo_cada-um-faz-de-um-jeito 2239 quadros em 84 s
+pronto 2026-12-27_fofo_cada-um-faz-de-um-jeito (Fofo, 37.33s) — aguardando revisão (revisao.jpg)
+começou 2026-12-27_fofo_cinco-minutos-no-carro
+voz -17.0 dB; trilha sob a voz -29.4 dB
+2026-12-27_fofo_cinco-minutos-no-carro 2593 quadros em 95 s
+pronto 2026-12-27_fofo_cinco-minutos-no-carro (Fofo, 43.22s) — aguardando revisão (revisao.jpg)
+começou 2026-12-27_fofo_o-diagnostico-saiu-e-agora
+voz -17.0 dB; trilha sob a voz -29.2 dB
+2026-12-27_fofo_o-diagnostico-saiu-e-agora 2442 quadros em 92 s
+pronto 2026-12-27_fofo_o-diagnostico-saiu-e-agora (Fofo, 40.71s) — aguardando revisão (revisao.jpg)
+começou 2026-12-27_fofo_cada-tarefa-uma-briga
+fila baixa: restam 3 roteiros. Claude, escrever o próximo lote.
+voz -17.0 dB; trilha sob a voz -29.2 dB
+2026-12-27_fofo_cada-tarefa-uma-briga 2613 quadros em 98 s
+pronto 2026-12-27_fofo_cada-tarefa-uma-briga (Fofo, 43.55s) — aguardando revisão (revisao.jpg)
+começou 2026-12-27_fofo_duas-da-manha-no-google
+fila baixa: restam 2 roteiros. Claude, escrever o próximo lote.
+voz -17.0 dB; trilha sob a voz -29.4 dB
+2026-12-27_fofo_duas-da-manha-no-google 2311 quadros em 87 s
+pronto 2026-12-27_fofo_duas-da-manha-no-google (Fofo, 38.52s) — aguardando revisão (revisao.jpg)
+prontos: 5
